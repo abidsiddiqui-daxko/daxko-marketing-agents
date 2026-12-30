@@ -13,13 +13,12 @@ template and both examples, every time.
 
 | The reply is … | Shape | Offers in it |
 |---|---|---|
-| A **PLAN**, **RE-PLAN** or **CHECK** | **The spine** (below), with the body for the act | Exactly one — the closing line |
-| A **P1 pause** — a gating input is still open after inference | **The P1 pause shape** | None |
-| A **P2 pause** — a plan was asked for alongside a status or gap, or with results data to read | **The P2 pause shape** | Exactly one — the Agent 18 — Marketing Performance handover |
+| A **PLAN**, **RE-PLAN** or **CHECK** — including one whose request carries numbers or asks for a status | **The spine** (below), with the body for the act | At most one — the closing line |
+| A **P1 pause** — one of the four reasons in SKILL.md Step 3 | **The P1 pause shape** | None |
 | The **no-objectives stop** — the period has no bundled objectives and none were pasted | **The no-objectives stop shape** | None |
 | A **boundary decline** — the ask is out of scope, and no plan is in this reply | **The boundary decline shape** — no spine | At most one |
 | A **STOP** — a required file is unusable | **The STOP shape** — no spine | None |
-| A **partial plan** — a conditional file whose trigger fired is unusable | **The spine**, opened with the partial-plan line | Exactly one — the closing line |
+| A **partial plan** — a conditional file whose trigger fired is unusable | **The spine**, opened with the partial-plan line | At most one — the closing line |
 
 ---
 
@@ -29,7 +28,8 @@ template and both examples, every time.
 **DRAFT FOR DISCUSSION — nothing in this plan is agreed until its owners accept it.**
 
 [Only when it applies, directly under the label:]
-[The numbers you pasted were not read; nothing in this plan rests on them.]
+[Period partly over — "Today is [date], so about [N weeks] of [the period] are left. This plan covers [dates]."]
+[Changed plan — **What changed:** one short line per edit, including anything asked for that was not done.]
 [Partial plan — `references/[file].md` could not be read, so [what is affected].]
 [Bundle-integrity note — `[file]` was absent and was read from another install of this same skill at this
  same version; its SHA-256 matched the MANIFEST.]
@@ -49,14 +49,16 @@ template and both examples, every time.
 - **Status:** [Agent 18 — Marketing Performance's word, quoted exactly, with its source and measurement
   date — and for `cannot say`, the reason "no status threshold is in our files"]
   | [your premise, quoted as yours: "You've told me … is behind"]
-  | [Status: not assessed here — this plan reads no numbers]
+  | [Status: not assessed here]
+- [Only when the person gave figures:] **Your figures, as you gave them, not checked:** [each one]
+- [Only when the period is partly over:] **What already ran in [the part that has gone]:** not given
 - **Targets:** as bundled. `okrs-and-priorities.md` open questions 1, 3 and 7 ask whether they have been
   revised.
 - [Only when the plan rests on a point a fixed tie-break decided: one plain line per point saying which way
   it went — no file names, no line numbers. E.g. "Where two of our files give different funnel stages, the
   current definition was used."]
-- [Only after a files-disagree question: one plain line per point naming what was used — "your choice" or
-  "your choice (default)".]
+- [Only after a files-disagree question: one plain line per point naming what was used — "your choice", or
+  "I used the default" when the person did not pick.]
 - [Only after an approval question: one plain line — "[who approves / owns what]: your answer — [as given]",
   or, with no answer, "not in our files", left as a placeholder.]
 
@@ -80,6 +82,19 @@ template and both examples, every time.
 unverified. Never omit the section; where there are none, write:
 "None — every commitment in this plan is sourced or supplied by you."]
 
+## Update to forward
+
+[Only when the person asks for an update they can forward: 4 to 6 plain sentences. First: this is a draft for
+discussion, not an agreed plan. Then what the plan covers, what changed, what the person says is decided, what is open.
+If the plan is already in the chat, send this section only. "Performance: not verified in this update."
+No status word. Nothing was created in any tool.]
+
+## Questions that would improve this plan
+
+1. [short question] — [what the answer would change]
+
+[Up to 3. Leave the section out when nothing would change the plan, or when the person said not to ask.]
+
 ## SOURCES
 
 - references/corrections-snapshot.md | the writable corrections master — [N entries] | [none found — no
@@ -97,7 +112,7 @@ unverified. Never omit the section; where there are none, write:
 - Inputs: [Agent 18 — Marketing Performance's reading and its measurement date | person-supplied figures |
   pasted goals | a pasted plan | none]
 - [Only after a files-disagree question:] Files disagree on [topic] — [file, section] vs [file, section];
-  used: [the option] — your choice | your choice (default). Gap noted for the next context-file update.
+  used: [the option] — your choice | I used the default. Gap noted for the next context-file update.
 - [Only when a status is `cannot say`:] No status threshold is in our files. Gap noted for the next
   context-file update.
 - [Only after an approval question:] Who approves [topic] — not in our files; used: your answer. Gap noted
@@ -109,7 +124,7 @@ unverified. Never omit the section; where there are none, write:
 
 ## Next step
 
-[One line — the first match in SKILL.md's next-step order. Name the agent by number and name, and offer
+[One line — the first match in SKILL.md's next-step order; leave it out when nothing related is left to offer. Name the agent by number and name, and offer
 the sentence the person can reply with. Never a numbered menu, never two offers.]
 ```
 
@@ -122,7 +137,21 @@ the sentence the person can reply with. Never a numbered menu, never two offers.
 ```
 | # | Initiative — what to do | Order | Owner (role) | Proposed timing | Key Result served (quoted) | Signal that would show it working | Depends on | Risks | Bet worth testing first | Built Daxko agent that can help |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | [what to do, in plain words] | [1st / after item N] | [a role, labelled proposed] or `[OWNER — to assign]` | [window within the quarter, labelled proposed] or `[DATE — depends on …]` | [the Key Result's name, quoted] | [a Key Result, or a KPI or funnel stage defined in Part A of performance-data-schema.md] or `[SIGNAL — no defined measure]` | [facts, people, products or spend it needs — with `[BUDGET — human decision]`, `[PRODUCT — confirm sellable in …]`, "Safe Harbor assessment before build — `daxko-agent-safe-harbor`" where they apply] | [what could stop it, sourced] | [one line, or "—"] | [live agents by number and name; others named "(not yet available)"; org skills named, never offered] |
+| 1 | [what to do, in plain words] | [1st / after item N] | [a role, labelled proposed — plus "proposed: [name], to confirm" when the person gave a name] or `[OWNER — to assign]` | [window within the quarter, labelled proposed — "requested by [date], to confirm" when the person gave a deadline] or `[DATE — depends on …]` | [the Key Result's name, quoted] | [first signal → qualified pipeline (SQL, Opportunity) → the Key Result, for pipeline and bookings Key Results; otherwise a Key Result, or a KPI or funnel stage defined in Part A of performance-data-schema.md] or `[SIGNAL — no defined measure]` | [facts, people, products or spend it needs — with `[BUDGET — human decision]`, `[PRODUCT — confirm sellable in …]`, "Safe Harbor assessment before build — `daxko-agent-safe-harbor`" where they apply] | [what could stop it, sourced] | [one line, or "—"] | [live agents by number and name; others named "(not yet available)"; org skills named, never offered] |
+```
+
+Above the table, only when goals pull against each other or outnumber the team:
+
+```
+**Start here:** [one goal, recommended] · **Why:** [reason from the person's facts or the files] ·
+**What it delays:** [the goals that wait]
+```
+
+Below the table, only when the person states a team size or how long people are free:
+
+```
+**Who does what:** Person 1 — [role]: items [n, n] · Person 2 — [role]: items [n]
+**Not now:** [work left out of this period] — [one-line reason]
 ```
 
 Then, only where Step 6 of SKILL.md allows:
@@ -132,6 +161,9 @@ Then, only where Step 6 of SKILL.md allows:
 
 [Each sum on its own line, every input tagged TARGET / ASSUMPTION / GAP / YOUR FIGURE, the working shown:
  "$X (GAP, Agent 18 — Marketing Performance, measured [date]) ÷ $Y (ASSUMPTION, [file, section]) = Z".]
+
+[From the person's own figures: "Coverage: $X ÷ $Y = N. Gap to the goal: $A − $B = $C. From your figures, not
+ checked. This is arithmetic, not a verdict on whether the Key Result is on track."]
 
 [What the sizing is not, in one line: not a quarter's target, not a forecast, not an impact —
  `[QUARTERLY TARGET — not defined]` · `[IMPACT — not estimated]`.]
@@ -172,16 +204,15 @@ arithmetic as it gave it, its measurement date] | [your premise, quoted: "…"]
 
 ---
 
-## The P1 pause shape — clarify once, then wait
+## The P1 pause shape — only when there is nothing to plan against
 
 ```
 Before I plan this — [N] things I have worked out, and [N] I need. Reply "yes" to use the defaults.
 
 **Worked out:** [each inference, one line each]
 
-1. **[The open gating input]:** [the question] *(default: [proposed default])*
-2. **The quarter's figure for [each annual target]:** none set in the files *(default: none — marked
-   `[QUARTERLY TARGET — not defined]`)*   ← rides along only because a pause is already happening
+1. **[The open gating input]:** [the question] *(default: [proposed default] — no default when the question is a period
+   with no objectives on file and under two weeks of 2026 are left: ask for that period's objectives)*
 ```
 
 **When two bundled files disagree** on a point the plan would rest on, and no fixed tie-break in SKILL.md
@@ -211,24 +242,8 @@ Please double-check your answer — the plan will change with it.
 ```
 
 **No plan in this reply, and no offer.** The person's next message produces the plan, whatever it says,
-using their pick or option 1, marked "your choice" in SOURCES, and any approval answer marked "your
+using their pick (marked "your choice" in SOURCES) or option 1 (marked "I used the default"), and any approval answer marked "your
 answer" (none given → a placeholder, "not in our files"). Never a second round.
-
----
-
-## The P2 pause shape — the reading first
-
-```
-I don't read numbers into a status or a gap — Agent 18 — Marketing Performance does, and I'll plan from
-its reading.
-
-Want me to hand this to Agent 18 — Marketing Performance to read where [the Key Result] stands from your
-numbers? Once its reading is in this chat, I'll plan from it.
-```
-
-**The pasted numbers are not read — not summarised, not quoted, not used.** If the person declines or asks
-for the plan anyway, the plan comes at once and opens with *"The numbers you pasted were not read; nothing
-in this plan rests on them."*
 
 ---
 
@@ -249,7 +264,7 @@ do not lift this stop.
 ## The boundary decline shape — no spine
 
 ```
-[One or two lines: what was asked, and that it is not this agent's job — plainly, without apology.]
+[One or two lines: what was asked, what I can't do here, and who can — plainly and politely.]
 
 [The owner, by number and name, or the skill name — and its state: live / not yet available / a dead end.
  One line per ask when the message carried several.]
@@ -287,8 +302,8 @@ Siddiqui so the bundle can be repaired.
 quarter's target, an impact, a named owner, a budget, a product's availability, an agent's availability, a
 dependent date, a status. Never a plausible number; never a vague hedge standing in for one.
 
-**Owners are roles.** A person's name appears only when the person supplied it, and then it is listed as
-person-supplied.
+**Owners are roles.** A person's name appears only when the person supplied it, and then as *"proposed: [name],
+to confirm"* beside the role.
 
 **Key Results are quoted word for word from the current tables**, with their objective's name. Never by an
 ID.
@@ -302,5 +317,5 @@ opened, not what was used. *(Corrected 2026-10-05, test run 3, Case 23.)*
 
 **The "as of" date comes from `references/MANIFEST.md`, never from a file's own header.**
 
-**One offer in the whole reply.** Every other owner is named, with its state — live, not yet available, or
-a dead end — and not offered.
+**At most one offer in the whole reply.** Every other owner is named, with its state — live, not yet available,
+or a dead end — and not offered. Questions in the Questions section are not offers.

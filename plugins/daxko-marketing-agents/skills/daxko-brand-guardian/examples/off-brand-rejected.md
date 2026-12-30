@@ -7,7 +7,7 @@ rule, and names the file the rule came from. No violation rests on taste.
 
 ## The submitted draft
 
-> **Market:** club · **Type:** ad
+> **Market:** club · **Type:** ad for Club Automation
 >
 > STOP LOSING MONEY!!! Our revolutionary app CRUSHES the competition and GUARANTEES 300% ROI in 30
 > days or less. Every gym that doesn't use us is falling behind. Users love our seamless,
@@ -29,7 +29,7 @@ rule, and names the file the rule came from. No violation rests on taste.
 |---|---|---|
 | Voice and tone | fail | ALL CAPS, stacked exclamation marks, hype language, aggressive urgency |
 | Terminology and naming | fail | Five banned words; "users" instead of members; no product named at all |
-| Visual identity | pass | Text only, no visual elements to assess |
+| Visual identity | not assessed | Text only, no visuals supplied |
 | Audience fit | fail | Shouts at club operators instead of speaking peer-to-peer with metrics |
 | Claims and proof | fail | "GUARANTEES 300% ROI in 30 days" is unverifiable and unsourced |
 | Call-to-action clarity | fail | "Learn more" is a banned generic CTA, stacked with two urgency tactics |
@@ -81,9 +81,8 @@ rule, and names the file the rule came from. No violation rests on taste.
 
 > **Recover more of the revenue you have already earned**
 >
-> Failed payments quietly cost clubs thousands every month. Club Automation recovers an average of
-> 69% of them, built on 30 years of revenue recovery experience — no chasing, no awkward calls from
-> your front desk team.
+> A failed payment is revenue your club has already earned. Club Automation recovers an average of
+> 69% of them, built on 30 years of revenue recovery experience.
 >
 > See it in action — book a 20-minute demo.
 
@@ -106,7 +105,8 @@ must carry its own source, or the rewrite fails the same dimension the original 
 |---|---|
 | **Every violation cites a rule and names its file** | Six violations, six citations. Nothing rests on "this feels wrong" |
 | **The draft is quoted exactly** | The reviewer can be checked; the writer can find the text |
-| **Visual identity still says `pass`** | All six rows always appear. A text-only ad has nothing visual to fail |
-| **One fail is enough** | Four dimensions failed here, but a single unsourced ROI claim would have rejected it on its own |
+| **Visual identity says `not assessed`** | All six rows always appear, but a text-only ad has nothing visual to check, so it is never a `pass` |
+| **One fail is enough** | Five dimensions failed here, but a single unsourced ROI claim would have rejected it on its own |
 | **The rewrite repairs, it does not reinvent** | Same offer, same audience, same channel — fixed. Creating new content belongs to Agent 13 — Content Production |
+| **The rewrite was read against the violations** | It opens with the club's problem, not the product, and none of the six violations is still there |
 | **The rewrite's own claim is sourced** | And the note says where from. A rewrite that introduces a fresh unsourced number repeats the original sin |

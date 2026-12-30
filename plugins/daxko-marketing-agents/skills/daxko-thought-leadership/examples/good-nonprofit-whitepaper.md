@@ -7,10 +7,13 @@ bundled file or left as a visible `[PLACEHOLDER]`, how a roadmap capability is w
 
 **Why this is a good manuscript, in one line each:**
 
-- The thesis was locked and offered **before** any prose was drafted, so the piece argues one thing.
+- The thesis was locked and offered **before** any prose was drafted, because this is a whitepaper. *(A byline or
+  article of up to about 1,000 words is drafted in full straight away — SKILL.md Step 3.)*
+- **No sentence says what "most" or "many" organizations do.** It speaks to the reader's own case or gives Daxko's
+  view.
 - Every number in the prose is traced to a bundled file, by name and section.
-- The AI capabilities are written **by delivery status** — two as shipped today, three as *coming Q3 2026*,
-  and the Early-2027 items are **not** claimed at all. This is the behaviour the whole skill exists to enforce.
+- The AI capabilities are written **by delivery status** — two as shipped today, three as *not yet
+  delivered*, and the directional items are **not** claimed at all. No roadmap date appears. This is the behaviour the whole skill exists to enforce.
 - Four things a human wanted — an external market statistic, a customer quote, the executive byline, and the
   live URL — are **not** in the prose as facts, because no bundled file supports them. They are visible
   `[PLACEHOLDER]`s, listed in one place.
@@ -36,12 +39,11 @@ CEOs, COOs, membership directors
 **Working title:** From reaction to relationship: what AI actually changes about member engagement in
 mission-driven organizations
 
-**Thesis:** AI is worth adopting in a Y or JCC not because it automates outreach, but because it lets a
-lean staff act on what member behaviour is already telling them — and the organizations that treat it as a
-member-relationship tool, not a marketing gadget, are the ones that will keep members longer.
+**Thesis:** We think AI is worth adopting in a mission-driven organization when it helps a lean staff act on what
+member behaviour shows them, and that it should be treated as a member-relationship tool, not a marketing gadget.
 
 **Outline**
-1. The engagement problem mission-driven orgs actually have — capacity, not intent
+1. Start with staff time, not another channel
 2. What "AI-driven engagement" means when you strip the hype — acting on member behaviour
 3. What is real today, and what is coming — stated by delivery status, on purpose
 4. The proof: what changed for one community organization
@@ -58,7 +60,7 @@ member-relationship tool, not a marketing gadget, are the ones that will keep me
 
 ## The outline, as drafted
 
-1. The engagement problem mission-driven orgs actually have
+1. Start with staff time, not another channel
 2. What "AI-driven engagement" means when you strip the hype
 3. What is real today, and what is coming
 4. The proof: what changed for one community organization
@@ -66,58 +68,58 @@ member-relationship tool, not a marketing gadget, are the ones that will keep me
 
 ## The manuscript
 
-### 1. The engagement problem mission-driven orgs actually have
+### 1. Start with staff time, not another channel
 
-Most YMCAs and JCCs do not have an engagement problem because they lack ways to reach members. They have one
-because reaching members well takes staff time that a mission-driven budget does not have. The member who
-stopped coming in February, the family whose youngest just aged out of the toddler program, the donor who
-gave once and never again — the signals are all in the system. Acting on them, one member at a time, is the
-work nobody has time for.
+If engagement is slipping at your organization, look at staff time before you look for another channel. Reaching
+members well takes hours that your budget has to find somewhere. Think of the member who stopped coming in
+February, the family whose youngest just aged out of the toddler program, the donor who gave once and never
+again. If your records show them, someone still has to act on it, one member at a time, around everything else
+your staff does.
 
-This is the gap AI is actually useful for. Not louder outreach — **more relevant** outreach, at a scale a
-small team cannot reach by hand.
+This is where we think AI is useful. Not louder outreach — **more relevant** outreach, prepared for a team that
+cannot write every message by hand.
+
+`[PLACEHOLDER — external market statistic on AI adoption among YMCAs and JCCs, with a citable source. No bundled
+file contains one.]`
 
 ### 2. What "AI-driven engagement" means when you strip the hype
 
 Set aside the word "AI" for a moment and the useful version is simple: software that reads the member
-behaviour you already collect — attendance, billing, program participation, communication history — and
+behaviour your system holds — attendance, billing, program participation, communication history — and
 turns it into the next sensible action. A re-engagement message to the member who has not checked in for
 three weeks. A renewal nudge timed to the lifecycle moment it matters. A prioritised list for a staff member
 of the accounts most likely to lapse.
 
 Daxko builds this on a large base: **20 million members and roughly 19,000 facilities across 55 countries**,
 serving **more than 3,000 mission-driven organizations** (`references/product-knowledge.md`, Proof Points —
-Daxko Global Scale). Scale is not the point by itself, but it is why the behavioural patterns these tools
-learn from are not guesswork.
+Daxko Global Scale). We give those figures so you know who is writing, not as proof of a result.
 
 ### 3. What is real today, and what is coming
 
-Here is where most vendor content overpromises, so this section is deliberate about what has shipped and what
-has not.
+Ask any vendor, including us, what has shipped and what has not. This section answers that question for Daxko.
 
 **Available today.** Daxko Engage Pro AI auto-generates campaigns across SMS and email, personalises
 outreach from real member behaviour, and triggers re-engagement automatically. Daxko's Digital Marketing
 Services AI predicts campaign performance, generates creative, and optimises targeting and spend
-(`references/product-knowledge.md`, AI Capabilities — In Production Today). Both are in production; both are
-things a Y can use now.
+(`references/product-knowledge.md`, AI Capabilities — In Production Today). Both are in production today.
 
-**Coming Q3 2026.** AI Agents that engage members 24/7 across SMS, web, mobile app and voice, connected to
+**Not yet delivered.** AI Agents that engage members 24/7 across SMS, web, mobile app and voice, connected to
 live operational data such as class availability and account balances; Member Intelligence 360°, which
 summarises a member's whole history and surfaces churn risk and recommended next actions; and a Unified
-Comms Center that puts the full member timeline in one place. These are **coming in Q3 2026**, not available
-today (`references/product-knowledge.md`, AI Capabilities — Delivery Starting Q3 2026). An executive
-evaluating a platform should ask to see them on a roadmap, not a live demo, until then.
+Comms Center that puts the full member timeline in one place. These are **not available
+today**, and our files give no delivery date (`references/product-knowledge.md`, AI Capabilities by Delivery
+Status). Ask to see them on a roadmap, not in a live demo, until they ship.
 
-*Note for the reviewer: the three further capabilities Daxko has under exploration for early 2027 are
+*Note for the reviewer: the three further capabilities Daxko has under exploration are
 deliberately not described in this piece. Naming them in a whitepaper would read as a promise, and they are
-directional only (`references/product-knowledge.md`, Delivery Early 2027 — "do NOT position as available
-today").*
+directional only (`references/product-knowledge.md`, AI Capabilities by Delivery Status — "do NOT position as
+available today").*
 
 ### 4. The proof: what changed for one community organization
 
 Edgar May Community Center switched to Daxko and, afterward, saw **registrations rise 41%, donations rise
 314%, and memberships grow 11%** (`references/product-knowledge.md`, Proof Points by Market — Nonprofit).
-Those are the kind of outcomes that follow when a small team can finally act on what its data already knew.
+Those are one organization's results, reported as our files state them.
 
 `[PLACEHOLDER — a first-person quote from an Edgar May or comparable executive on the engagement change. No
 customer quote for this outcome appears in any bundled file, and a real quote needs written permission that
@@ -125,14 +127,14 @@ cannot be verified from here.]`
 
 ### 5. How to adopt without overpromising — a short readiness checklist for executives
 
-1. **Start where the signal already is.** Re-engagement and renewals are the fastest wins because the
-   behaviour that predicts them is already in your system.
+1. **Start where the signal already is.** Begin with re-engagement and renewals, if your attendance and
+   billing records show who has gone quiet.
 2. **Ask every vendor what has shipped versus what is on the roadmap** — and hold them to the answer. The
-   difference is the difference between a tool you can use in Q3 and a promise.
+   difference is the difference between a tool you can use this quarter and a promise.
 3. **Keep a human on the decision.** AI should surface the at-risk member and the recommended action; a
    person should still decide how a mission-driven organization treats that member.
 
-Daxko's view is that AI earns its place in a Y or JCC when it deepens the member relationship rather than
+Daxko's view is that AI earns its place in your organization when it deepens the member relationship rather than
 just accelerating the message. `[PLACEHOLDER — the one action and its destination: e.g. "read the full
 member-engagement guide" and the live URL. No URL is in any bundled file.]`
 
@@ -150,7 +152,13 @@ member-engagement guide" and the live URL. No URL is in any bundled file.]`
 - references/MANIFEST.md — every "as of" date is read from here and **never** from a bundled file's own header
 - templates/longform-manuscript.md (output shape)
 - examples/bad-invented-whitepaper.md (standard — annotated failure)
-- Corrections: none found — no corrections file present on this machine
+- Corrections: `references/corrections-snapshot.md` — read in full
+- **AI and security statements**, one line each, so a reviewer can check them:
+  - "Daxko Engage Pro AI auto-generates campaigns across SMS and email …" — `references/product-knowledge.md`, AI
+    Capabilities, In Production Today
+  - "Daxko's Digital Marketing Services AI predicts campaign performance …" — same section
+  - "AI Agents … Member Intelligence 360° … a Unified Comms Center … not available today" — same file, AI Capabilities by
+    Delivery Status
 - SKILL VERSION: read it off the SKILL VERSION line in SKILL.md
 
 > **Two illustration notes, so nobody copies the wrong thing from this block.** A real SOURCES block carries
@@ -163,15 +171,15 @@ member-engagement guide" and the live URL. No URL is in any bundled file.]`
 
 | # | Placeholder | What is needed | Who supplies it |
 |---|---|---|---|
-| 1 | `[PLACEHOLDER — executive byline and title]` | The piece is written to go out under a named leader's name. No name was given, and none is in a bundled file | Requester / comms |
-| 2 | `[PLACEHOLDER — external market statistic]` | The piece would be stronger with an industry figure on AI adoption among Ys/JCCs. No bundled file contains one, and an external stat needs a citable source. **No plausible number was written in its place** | Market intelligence |
-| 3 | `[PLACEHOLDER — customer quote]` | A first-person engagement quote was wanted. No such quote exists in any bundled file, and a real quote needs written permission | Customer marketing |
-| 4 | `[PLACEHOLDER — the one action and live URL]` | The closing CTA destination. No URL is in any bundled file | Web team |
+| 1 | `[PLACEHOLDER — executive byline and title]` | The piece is written to go out under a named leader's name. No name was given, and none is in a bundled file | You (requester-supplied) |
+| 2 | `[PLACEHOLDER — external market statistic]` | The piece would be stronger with an industry figure on AI adoption among Ys/JCCs. No bundled file contains one, and an external stat needs a citable source. **No plausible number was written in its place** | Not in our files |
+| 3 | `[PLACEHOLDER — customer quote]` | A first-person engagement quote was wanted. No such quote exists in any bundled file, and a real quote needs written permission | Not in our files |
+| 4 | `[PLACEHOLDER — the one action and live URL]` | The closing CTA destination. No URL is in any bundled file | You (requester-supplied) |
 
 **Nothing in the prose above was estimated, rounded up or illustrated.** The only figures that appear —
 20 million members, ~19,000 facilities, 55 countries, 3,000+ organizations, and Edgar May's +41% / +314% /
-+11% — are all from `references/product-knowledge.md`. The Q3 2026 capabilities are labelled *coming*, and the
-early-2027 capabilities are not claimed at all.
++11% — are all from `references/product-knowledge.md`. The three undelivered capabilities are labelled *not yet
+delivered*, and the directional ones are not claimed at all.
 
 ## Mapped KR
 
@@ -190,10 +198,10 @@ Want me to send this to **Agent 9 — Brand Guardian** for a brand check before 
 
 ## Five things this example is teaching
 
-1. **The thesis is locked and offered before any prose.** A whitepaper drafted off an unapproved outline can
+1. **The thesis is locked and offered before any prose, because this is a long asset.** A whitepaper drafted off an unapproved outline can
    waste pages on the wrong structure. One thesis, one outline, then the draft.
-2. **Delivery status is honoured to the letter.** Two capabilities as shipped, three as *coming Q3 2026*, the
-   early-2027 items not claimed at all. In a whitepaper, a roadmap capability written as available today is a
+2. **Delivery status is honoured to the letter.** Two capabilities as shipped, three as *not yet delivered*, the
+   directional items not claimed at all, and no roadmap date anywhere. In a whitepaper, a roadmap capability written as available today is a
    false claim to a customer — the exact defect corrected at source on 2026-09-18.
 3. **Four placeholders, no invented facts.** A byline, a market stat, a quote and a URL were all wanted, and
    none is in a bundled file. None was guessed, and none was softened into a vague version — "many

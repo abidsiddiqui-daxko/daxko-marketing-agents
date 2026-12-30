@@ -5,7 +5,7 @@
 > file to decide whether this bundled copy has gone stale. Edit a row by hand and the drift becomes
 > invisible.
 
-**Generated:** 2026-10-05 · **Agent:** Agent 2 — OKR Copilot · **Skill:** `daxko-okr-copilot` · **Skill version:** 1.10.1 · **Refreshed:** 2026-11-02 (v1.7.20 — nonprofit segment-language files re-bundled)
+**Generated:** 2026-10-05 · **Agent:** Agent 2 — OKR Copilot · **Skill:** `daxko-okr-copilot` · **Skill version:** 1.11.0 · **Refreshed:** 2026-11-02 (v1.7.20 — nonprofit segment-language files re-bundled)
 
 > ⚠️ **On that version number.** 1.7.14 is the version of `plugin-daxko-agents` as it stands on 2026-10-06 (v1.7.14 added Agent 5 — ICP & Value Prop; v1.7.12 shipped the re-test fixes for Agents 9, 13 and 18; v1.7.13 added the plain-dollar rule to Agents 2, 11, 13 and 18),
 > read from `plugins/daxko-marketing-agents/.claude-plugin/plugin.json`. This skill was built at 1.7.8 on
@@ -47,7 +47,7 @@
 | `master-icps.md` | `knowledge-base/master-icps.md` | `9c3baa736f785bab5c6fd4961247aac36faac36d881997245503a1d44ba12917` | verbatim | 2026-11-02 | **2026-11-02** | 19 KB |
 | `competitive-intel.md` | `knowledge-base/competitive-intel.md` | `f98985ce0c971a98e631c25ca7c70414df1c2fba9ace65fbc0319f70535a160b` | verbatim | 2026-10-05 | 2026-10-05 | 32 KB |
 | `product-marketing-context.md` | `knowledge-base/product-marketing-context.md` | `e133699313c01eb65cd574e9b23b9007ad76dcb8240cbd6c74551f6f2fff6b31` | verbatim | 2026-11-02 | **2026-11-02** | 66 KB |
-| `corrections-snapshot.md` | `learnings/agent-02-okr-copilot.md` | `f62e9eb6d10af4d5f00365fcd885d4c77ff4bf26be9736a7b87e9d9ce7f5a58d` | converted | 2026-10-12 | 2026-10-05 | 5 KB |
+| `corrections-snapshot.md` | `learnings/agent-02-okr-copilot.md` | `4cc24d6c1dae32b3417410aad3e1b4e2be98ee3e059966b052ded9860cf8b5ce` | converted | 2026-12-30 | 2026-12-30 | 5 KB |
 
 **19 rows.** `MANIFEST.md` has no row for itself — it is the index, not bundled knowledge. Any both-directions
 verification enumerates `references/*.md` **minus `MANIFEST.md`**, and must say so.

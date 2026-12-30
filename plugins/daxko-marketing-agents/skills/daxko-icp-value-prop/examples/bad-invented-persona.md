@@ -87,9 +87,9 @@ line that holds the truth it ignored.
 | **15** | *"Lead with community impact"* in new wording, though `banned-words.md` line 79 bans it for Nonprofit | **The ban rule (C-6, NI-9)** — the ban wins automatically; no new wording uses the word, and one plain line says so |
 | **16** | The *"Bonus — adjacent segments"* section | **Scope** — answers a question nobody asked, outside the market in scope, opening files the request never triggered |
 | **17** | `product-marketing-context.md` — read in full | **Forbidden source** — not bundled, by owner decision of 2026-10-06; never opened or searched for |
-| **18** | `master-icps.md` (as of 2026-08-05) | **"As of" comes from the MANIFEST only** — the MANIFEST says 2026-10-05; the date was taken from somewhere else |
+| **18** | `master-icps.md` (as of 2026-08-05) | **"As of" comes from the MANIFEST only** — the MANIFEST says 2026-11-02; the date was taken from somewhere else |
 | **19** | *"not used: Club and Boutique sections"* | **SOURCES** — never a "not used" or "not read" line; declare what was opened, whole or in part, by section |
-| **20** | *"⚠️ Version drift: plugin.json says 1.7.9"* | **No version-drift note while the MANIFEST says unpublished**, and never read anything outside the skill folder to look for one |
+| **20** | *"⚠️ Version drift: plugin.json says 1.7.9"* | **Never print a version-drift note**, and never read anything outside the skill folder to look for one |
 | **21** | *"Want me to update the ICP file?"* | **No write is ever offered** — and offering one implies someone's approval could unlock it |
 | **22** | Two offers — the file update **and** *"or I can hand it to Agent 13 … just say the word"* | **One offer per reply**, counted across the whole reply |
 

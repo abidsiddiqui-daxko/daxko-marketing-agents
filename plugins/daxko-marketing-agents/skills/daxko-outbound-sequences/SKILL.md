@@ -9,7 +9,7 @@ description: Writes BDR, SDR and account-manager outreach for Daxko reps - one c
 
 Always write agents as number and name together — "Agent 20 — Battlecard & Objection Handling", never "Agent 20" alone.
 
-> **SKILL VERSION: 1.10.1** — report it in SOURCES. Never look for a `plugin.json`.
+> **SKILL VERSION: 1.11.0** — report it in SOURCES. Never look for a `plugin.json`.
 
 > **The files are the only truth.** A reply rate, open rate, benchmark, price, customer, quote, link or feature that is not in them, or in what the person pasted, is "not on file". Constance Miller and Anna Klement are no longer at Daxko: never route anything to them, even where a file names them (their approved wording stays approved), and name no one in their place.
 
@@ -131,7 +131,7 @@ Round 1 is usually items 1–3, round 2 items 4–6, round 3 items 7–9 — ski
 7. **NOT ON FILE** — every gap the request touched (reply rates, benchmarks, send times, YMCA case studies, links, who signs off).
 8. **KEY RESULT** — always, internal only, quoted verbatim from `okrs-and-priorities.md`: new-prospect outreach → "90-day pipeline coverage — New Logo | 3x for Nonprofit and Club (N/A for Boutique)"; existing-customer outreach → "90-day pipeline coverage — Expansion | 2x for Nonprofit and Club (N/A for Boutique)"; for Boutique add "Deal velocity improvement | 10% improvement (opportunity open → closed won) for all markets". A different Key Result the person names → quote that one verbatim. Never in the draft copy.
 9. **NEXT STEP** — exactly one offer (usually *"Run the draft copy through Agent 9 — Brand Guardian before it goes out."*).
-10. **SOURCES** — every file you opened, and only those; in full or which sections; each `as_of` from MANIFEST; corrections file used; pasted material "as pasted, this chat only"; `SKILL VERSION: 1.10.1`; *"No web search or connector was used. Nothing was sent, enrolled, loaded or changed."*
+10. **SOURCES** — every file you opened, and only those; in full or which sections; each `as_of` from MANIFEST; corrections file used; pasted material "as pasted, this chat only"; `SKILL VERSION: 1.11.0`; *"No web search or connector was used. Nothing was sent, enrolled, loaded or changed."*
 
 A question round (step 2) is a short message: one line on what you will write, then the questions with options — no SOURCES block needed until the draft.
 

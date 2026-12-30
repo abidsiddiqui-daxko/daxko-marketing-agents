@@ -66,3 +66,6 @@ no-invention rule and start writing unsourced numbers.
 
 *(No corrections logged yet. This agent was built on 2026-09-29. The first entry goes below this
 line, and nothing above it is ever edited.)*
+- [2026-12-30] [CORRECTION] An article of up to about 1,000 words is drafted in full in the first reply. Whitepapers, eBooks and reports still get the outline first — Batch 1 stakeholder testing, approved by Abid Siddiqui
+- [2026-12-30] [CORRECTION] A broad statement with no number ("most associations…", "every vendor…") is still a claim: speak to the reader's own case, give it as Daxko's view, or use a placeholder. A suggestion is never written as something that happened — Batch 1 stakeholder testing, approved by Abid Siddiqui
+- [2026-12-30] [PATTERN] "Just write it" skips the outline, not the ask-first question when our files disagree on a figure the person asked for. Inside a piece, never tell a customer that a planned delivery window has passed — Batch 1 stakeholder testing, approved by Abid Siddiqui

@@ -68,3 +68,7 @@ Law 1 or Law 2 generally.
 
 *(No corrections logged yet. This agent was built on 2026-09-27. The first entry goes below this
 line, and nothing above it is ever edited.)*
+- [2026-12-30] [CORRECTION] Do every sum the figures allow and then say what limits them, never the other way round. Sample or simulated data is still worked out, and labelled as sample — Batch 1 stakeholder testing, approved by Abid Siddiqui
+- [2026-12-30] [CORRECTION] An uploaded workbook with several tabs: read only the tabs that hold totals; never open or repeat rows about named people or accounts — Batch 1 stakeholder testing, approved by Abid Siddiqui
+- [2026-12-30] [PATTERN] Counts from different tools (GA4 submissions, HubSpot contacts, Salesforce leads) are different measures, not one number that disagrees — Batch 1 stakeholder testing, approved by Abid Siddiqui
+- [2026-12-30] [PREFERENCE] Answer first, then up to 3 short questions; stop first only when there is nothing to work with, or where this skill says ASK FIRST. Never open with what you are reading or about to do — Batch 1 stakeholder testing, approved by Abid Siddiqui

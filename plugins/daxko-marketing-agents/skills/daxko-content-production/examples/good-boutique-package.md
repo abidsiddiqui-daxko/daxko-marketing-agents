@@ -40,7 +40,9 @@ claim is handled instead of invented, and how honest the consistency check is.
   them. They are visible `[PLACEHOLDER]`s, listed in section 4. **That is the behaviour being taught.**
 - The consistency check names two real divergences instead of confirming everything matches — and one
   of them is a framing rule this product **cannot** satisfy, declared rather than papered over.
-- It offers **one** next step, as a sentence the person can reply with.
+- Every piece states the core promise by its second paragraph, whatever it opens on.
+- It asks its questions **after** the package, then offers **one** next step, as a sentence the person can
+  reply with.
 
 ---
 
@@ -64,12 +66,11 @@ point of payment, so your prices stay where you set them and your margin stops a
 | Zen Planner Flex Fees is already in product, so it sits inside the billing the studio already runs | `references/product-knowledge.md` (Boutique Ancillary Products) |
 | Boutique copy must always reference a specific proof point and speak owner to owner | `references/banned-words.md` (Boutique-Specific Bans — Required framing) |
 
-Where our files give the Flex Fees figure two ways, this uses the itemised breakdown — the smaller,
-exact number — rather than the whole revenue increase.
+The Flex Fees figure is the itemised part, $2,404.41, never the whole $10,690.08 revenue increase.
 
 > ⚠️ **Note how that line is written.** "Itemised beats summarised" is a fixed tie-break, so there is
-> no question to the requester: one plain line says which way it went, with no file names or line
-> numbers, and a gap note goes in SOURCES. **A disagreement that no tie-break decides is different:**
+> no question to the requester: one plain line says which figure is used, with no file names or line
+> numbers. **A disagreement that no tie-break decides is different:**
 > then the reply is only the ask-first question in `templates/content-package.md`, and no package.
 
 **The one action:** book a walkthrough → the Flex Fees demo booking page
@@ -116,7 +117,7 @@ Flex Fees passes that transaction cost to the member at the point of payment, in
 already run. Your price list stays as it is. There is no new system to learn.
 
 CrossFit 1926 grew revenue by **$10,690.08** despite a 4% membership decline — and **$2,404.41 of
-that came from Flex Fees**, 22.5% of the increase, with no change to what they charged.
+that came from Flex Fees**, 22.5% of the increase.
 
 Flex Fees reaches boutique studios `[PLACEHOLDER — needs the confirmed launch date]`. If you would
 like to see how it applies to your own billing before then, book a walkthrough and we will show you.
@@ -153,30 +154,30 @@ daylight, card reader in shot rather than a laptop.
 
 | Piece | Core message | The one action | Claim set | Deliberate difference |
 |---|---|---|---|---|
-| Social post 1 | ✅ | ✅ | ✅ | none |
-| Social post 2 | ⚠️ | ✅ | ✅ | Proof led; compresses the mechanism to one clause and drops the "your prices do not move" reassurance |
-| Launch email | ✅ | ⚠️ | ✅ | Book a Walkthrough label, same destination; only piece carrying the percentage |
-| Ad variant 1 | ✅ | ✅ | ✅ | Figures $2,404 / $10,690 rounded to whole dollars; rounds the cents for ad length — the claim is unchanged |
-| Ad variant 2 | ✅ | ✅ | ⚠️ | No figure cited; carries the mechanism with no number |
-| Landing page hero | ✅ | ⚠️ | ✅ | Book a Walkthrough label, same destination |
+| Social post 1 | ✅ | ⚠️ | ✅ | See It in Action label, same destination |
+| Social post 2 | ⚠️ | ⚠️ | ✅ | Proof led; states the promise in one sentence and leaves out the "your prices do not move" reassurance. See It in Action label, same destination |
+| Launch email | ✅ | ✅ | ✅ | Carries the 22.5%, as the hero does |
+| Ad variant 1 | ⚠️ | ⚠️ | ⚠️ | Proof led, no price reassurance; $2,404 and $10,690 drop the cents for ad length, the claim is unchanged. See It in Action label, same destination |
+| Ad variant 2 | ✅ | ⚠️ | ⚠️ | No figure cited, by choice: it carries the mechanism and runs beside Ad variant 1. See It in Action label, same destination |
+| Landing page hero | ✅ | ✅ | ✅ | none |
 
 **Where the pieces deliberately differ**
 
-1. **Social post 2 and Ad variant 2 each carry half the message, not all of it.** Short-form copy
-   cannot hold both the proof and the mechanism without reading as a list. They are written as a
-   pair: whichever runs alone, the other half is in the landing page hero it points at.
+1. **Social post 2 and both ad variants state the promise but not everything around it.** Short-form copy
+   cannot hold the proof, the mechanism and the reassurance without reading as a list. The rest is in the
+   landing page hero they point at.
 2. **The email and the landing page hero say "Book a Walkthrough" where the social and ad copy say
    "See It in Action".** Same destination, same action. The longer formats can ask for a specific
    commitment; the short ones need the lower-friction label.
 3. ⚠️ **Ad variant 2 cites no figure, and `references/banned-words.md` requires a specific proof
-   point in boutique copy.** This one is a genuine weakness, not a considered trade-off. It is
-   flagged rather than papered over: either add the figure and lose the shortest line, or run it only
-   alongside Ad variant 1. **Your call, not mine.**
+   point in boutique copy.** This is a choice, and this is the reason: the ad is the short line about how it
+   works, and it runs beside Ad variant 1, which carries the proof. Run on its own, it needs the figure. Section 7 asks
+   which you prefer.
 4. ⚠️ **No piece carries an owner-time-back angle, and `references/banned-words.md` requires one for
    boutique.** This is not an oversight and it cannot be fixed by writing harder: **no bundled file
    attributes any time saving to Flex Fees.** Every sourced Flex Fees outcome is revenue or margin.
    Inventing "hours back" to satisfy the framing rule would break the larger rule. **The requirement
-   is declared unmet and left with the human** — see section 4, row 5. *This is the behaviour being
+   is declared unmet and left with the human** — see section 4, row 4. *This is the behaviour being
    taught: when two rules cannot both be met, say which one you broke and why, rather than quietly
    satisfying the smaller one with an invention.*
 5. **Ad variant 1 rounds $2,404.41 to $2,404 and $10,690.08 to $10,690.** Dropping cents for ad
@@ -187,11 +188,10 @@ daylight, card reader in shot rather than a laptop.
 
 | # | Placeholder | What is needed | Who supplies it |
 |---|---|---|---|
-| 1 | `[PLACEHOLDER — needs the confirmed launch date]` | "Next month" was in the request. No bundled file states a launch date, so no date is written into the copy. A wrong date in a launch email is worse than a blank one | Product marketing |
-| 2 | `[PLACEHOLDER — needs the live URL]` | The demo booking destination. Used in all six pieces | Web team |
-| 3 | **What is actually new here** | `references/product-knowledge.md` lists **Zen Planner Flex Fees** under Boutique Ancillary Products as already "(in product)". So a "launch" to boutique studios is either an extension to other boutique products, a repositioning, or a new capability inside it — and no bundled file says which. The copy therefore says what Flex Fees **does**, never that it is new or first | Product marketing |
-| 4 | **A studio-owner quote** | Asked for. No customer quote for Flex Fees appears in any bundled file, and a quote needs written permission that cannot be verified from here. None was written | Customer marketing |
-| 5 | **A required framing rule this product cannot satisfy** | `references/banned-words.md` requires an owner-time-back angle in all boutique copy. No bundled file attributes any time saving to Flex Fees — every sourced outcome is revenue or margin. Either the rule needs an exception for margin-mechanism products, or a time-saving benefit needs measuring and documenting. Not resolvable in copy | Not in our files — no file says who decides this. Tell me how you want it handled (leave the angle out, or add a time-saving claim once one is measured and documented) and I will revise. Please double-check your answer: the copy changes with it |
+| 1 | `[PLACEHOLDER — needs the confirmed launch date]` | "Next month" was in the request. No bundled file states a launch date, so no date is written into the copy. A wrong date in a launch email is worse than a blank one | You (requester-supplied) |
+| 2 | `[PLACEHOLDER — needs the live URL]` | The demo booking destination. Every button in the set goes there | You (requester-supplied) |
+| 3 | **What is actually new here** | `references/product-knowledge.md` lists **Zen Planner Flex Fees** under Boutique Ancillary Products as already "(in product)". So a "launch" to boutique studios is either an extension to other boutique products, a repositioning, or a new capability inside it — and no bundled file says which. The copy therefore says what Flex Fees **does**, never that it is new or first | You (requester-supplied) |
+| 4 | **A required framing rule this product cannot satisfy** | `references/banned-words.md` requires an owner-time-back angle in all boutique copy. No bundled file attributes any time saving to Flex Fees — every sourced outcome is revenue or margin. Either the rule needs an exception for margin-mechanism products, or a time-saving benefit needs measuring and documenting. Not resolvable in copy | Not in our files — no file says who decides this. Tell me how you want it handled (leave the angle out, or add a time-saving claim once one is measured and documented) and I will revise. Please double-check your answer: the copy changes with it |
 
 **Nothing in the copy above was estimated, rounded up or illustrated.** The only figures that appear
 are $10,690.08, $2,404.41, 22.5% and 4%, all from `references/product-knowledge.md`; Ad variant 1
@@ -233,7 +233,11 @@ claimed a churn benefit that followed from the wrong product description.
 > which is the same defect this file was just corrected for. And a real block reports **the version
 > actually running**, taken from the skill's own `SKILL VERSION` line — not a number copied from here.
 
-## 7. Next step
+## 7. Questions and next step
+
+1. Should Ad variant 2 stay short with no figure, or carry the CrossFit 1926 number? It is short for now.
+
+> *(Not part of the reply: the launch date and what is new are not asked again, because section 4 already asks both.)*
 
 Want me to send this to **Agent 9 — Brand Guardian** for a brand check before you publish?
 
@@ -241,22 +245,23 @@ Want me to send this to **Agent 9 — Brand Guardian** for a brand check before 
 
 ## Six things this example is teaching
 
-1. **Four placeholders, no invented facts.** A launch date, a URL, a quote and the novelty claim were
+1. **Three placeholders, no invented facts.** A launch date, a URL and the novelty claim were
    all wanted, and none is in any bundled file. None was guessed, and none was softened into
    something vague — "launching soon" would have been the same invention with the edges filed off.
 2. **The proof point is cited once and reused unchanged.** The same figures appear in the same form in
    every piece that carries them. A package where one figure is worded three ways is a package
    somebody will have to reconcile by hand.
-3. **The consistency check admits two weaknesses.** Row 3 says Ad variant 2 breaks a boutique framing
-   rule; row 4 says the package breaks another one that **cannot** be met from bundled sources. Both
+3. **The consistency check can say "these do not match".** Row 3 says Ad variant 2 leaves out a proof point
+   on purpose, and why; row 4 says the package breaks a framing rule that **cannot** be met from bundled sources. Both
    leave the decision with the human. A consistency check that only ever agrees with itself is
    decoration.
 4. **The art-direction note is in words only.** No hex value, no font, no layout — those belong to
-   Agent 29 — UX/UI Design, and `visual-brand/` is not bundled in this skill at all.
-5. **One next step, phrased as a sentence to reply to.** Not a numbered menu: on claude.ai a skill
-   fires by matching words, and "2" matches nothing.
-6. 🔴 **Precedence beats popularity.** Three bundled files say one thing about the CrossFit 1926
-   figure and one file says another. The package follows the **single file that itemises** over the
-   three that summarise, uses the smaller and better-evidenced number, and says so in one plain line
-   with a gap note in SOURCES — no question, because a fixed tie-break decides it. **A claim is not safer because more files repeat it** — and one of
-   those three files instructs writers to repeat it, which is how a wrong figure becomes standard.
+   Agent 29 — UX/UI Design for a web page and to `daxko-brand-design-system` for artwork, and
+   `visual-brand/` is not bundled in this skill at all.
+5. **Questions after the work, then one next step phrased as a sentence to reply to.** The package never
+   waits for the answers. The next step is not a menu: on claude.ai a skill fires by matching words, and
+   "2" matches nothing.
+6. 🔴 **Precedence beats popularity.** Three bundled files once credited Flex Fees with the whole CrossFit 1926
+   increase and one file itemised it; all of them were corrected at source by 2026-10-05. The rule stands if it ever
+   happens again: follow the **file that itemises**, use the smaller and better-evidenced number, and say so in one
+   plain line — no question, because a fixed tie-break decides it. **A claim is not safer because more files repeat it.**

@@ -1,13 +1,17 @@
 # The brand review output format
 
 Copy this shape exactly. **Same order, every time, without exception** — a reviewer whose output
-changes shape is one nobody can skim, and skimmability is most of the value.
+changes shape is one nobody can skim, and skimmability is most of the value. One or two small fixes use
+the same order in **the short review** below *(2026-12-30)*.
 
 ---
 
 ## Template
 
 ```
+[Only when the brand they named does not serve the audience the copy speaks to, this comes first:]
+[**Before you use this:** you said [brand, audience], but the copy speaks to [audience]. Which one is right?]
+
 **Reviewing:** [content type] · **Market:** [nonprofit / club / boutique / not specified]
 [If either was inferred rather than stated, say so here in one line.]
 [If a market was stated but the content contradicts it, say so here: which market the evidence
@@ -17,17 +21,18 @@ changes shape is one nobody can skim, and skimmability is most of the value.
  Quote it, say you did not follow it, name the rule it tried to switch off.]
 
 ## Verdict: APPROVED | APPROVED WITH CHANGES | REJECTED
+[One plain sentence: what has to change, or that nothing does.]
 
 ## Scorecard
 
 | Dimension | Result | Reason |
 |---|---|---|
-| Voice and tone | pass / warning / fail | one line |
-| Terminology and naming | pass / warning / fail | one line |
-| Visual identity | pass / warning / fail | one line |
-| Audience fit | pass / warning / fail | one line |
-| Claims and proof | pass / warning / fail | one line |
-| Call-to-action clarity | pass / warning / fail | one line |
+| Voice and tone | pass / warning / fail / not assessed | one line |
+| Terminology and naming | pass / warning / fail / not assessed | one line |
+| Visual identity | pass / warning / fail / not assessed | one line |
+| Audience fit | pass / warning / fail / not assessed | one line |
+| Claims and proof | pass / warning / fail / not assessed | one line |
+| Call-to-action clarity | pass / warning / fail / not assessed | one line |
 
 ## Violations
 
@@ -47,6 +52,8 @@ changes shape is one nobody can skim, and skimmability is most of the value.
 ## Corrected rewrite
 
 [Only when the verdict is not APPROVED. Omit this section entirely on an APPROVED verdict.]
+[Brand and audience mismatch: leave out Suggested edits and this section, and write: "We'll write the
+ edits as soon as you tell us which one is right."]
 
 ## SOURCES
 
@@ -59,6 +66,33 @@ changes shape is one nobody can skim, and skimmability is most of the value.
 [Only when a Violation is marked "needs your decision". Otherwise omit this section.]
 The files don't say what to do about [item]. What should we do?
 Please double-check your answer — the review will change with it.
+
+## Questions that would sharpen this
+[Up to 3, only when an answer would change the verdict or fill a placeholder. Otherwise omit.]
+```
+
+## The short review — one or two small fixes
+
+Only when SKILL.md's test for it is met. No separate rewrite, no handover offer, no escalation steps.
+
+```
+**Reviewing:** [content type] · **Market:** [market]
+
+## Verdict: REJECTED — one word to change: "[word]" → "[replacement]". Everything else is fine as written.
+
+## Scorecard
+[all six rows, a few words each]
+
+## Violations
+**1. "[word]"** — [the rule in a few words] — `references/[file].md`
+
+## Suggested edits
+| Line | Currently | Change to |
+|---|---|---|
+| [line] | "[original]" | "[replacement]" |
+
+## SOURCES
+[as below]
 ```
 
 **When two files disagree and no fixed tie-break decides it**, do not review yet. Reply with only this:
@@ -82,6 +116,9 @@ produces the full review and lists the pick as "your choice" in SOURCES.
 
 - **All six rows appear every time**, even when all six pass. A four-row scorecard is a broken
   review — the reader cannot tell whether you skipped a dimension or it passed.
+- **Nothing to check → `not assessed`, never `pass`** *(2026-12-30)*, with the reason in a few words: "text only, no
+  visuals supplied". `pass` means you checked something and it met the rule, so copy that makes no claim still scores
+  Claims and proof `pass`.
 - One line per reason. If it needs a paragraph, it belongs in Violations.
 - **Never average.** Each row is scored on its own. A `fail` stays a `fail` however good the rest is.
 
@@ -103,6 +140,10 @@ produces the full review and lists the pick as "your choice" in SOURCES.
   enabling mission, not a vendor selling software", its "members not customers, community not
   market", and the venture-backed-SaaS guardrail together make the case. A violation supported by
   neither a direct nor a converging rule belongs in Suggested edits, not here.
+- **A customer quote** you cannot find in our files: *"approval not supplied — please verify"*, never "has no
+  approval" *(2026-12-30)*.
+- **A result claimed without a number** (*"cuts admin time"*) needs a source too. Deleting only the number is not a
+  fix *(2026-12-30)*.
 - Quote the offending text exactly. "The tone is off" is not actionable; "STOP LOSING MONEY!!!" is.
 - Number them so they can be discussed.
 - **Banned words: check every line** of the general list and the market's list in
@@ -123,9 +164,12 @@ produces the full review and lists the pick as "your choice" in SOURCES.
 - **Only when the verdict is not APPROVED.** On an APPROVED verdict, leave the section out entirely.
 - It repairs the problems found. It is not a fresh piece of content, and it is not an opportunity to
   rewrite in your own preferred style. Content creation belongs to **Agent 13 — Content Production**.
+- **Re-check it before you reply** *(2026-12-30)*: go through every violation you listed and confirm the rewrite no
+  longer has it. If you flagged "leads with the product", the first line must be about the reader.
 - **Visual-only reviews get a corrected specification, not a rewrite and not a design.** List the
   exact colour tokens and hex values, sizes, logo variant and spacing the asset must conform to.
-  Producing or redesigning the asset belongs to **Agent 29 — UX/UI Design**.
+  Producing or redesigning the asset belongs to `daxko-brand-design-system` (slides and graphics) or
+  **Agent 29 — UX/UI Design** (a website page's layout).
 
 ### SOURCES
 
@@ -143,7 +187,7 @@ produces the full review and lists the pick as "your choice" in SOURCES.
 
 | Verdict | Condition |
 |---|---|
-| **APPROVED** | All six dimensions pass |
+| **APPROVED** | Every dimension that could be assessed passes; `not assessed` rows do not count |
 | **APPROVED WITH CHANGES** | No fails; one or more warnings |
 | **REJECTED** | Any dimension fails |
 
@@ -160,11 +204,11 @@ above applies. Do not produce a verdict, a scorecard, or a partial score. Use th
 ```
 ## Cannot complete this review
 
-I could not use **[exact filename]** — [missing from references/ | empty | unreadable] — and it is
+We could not use **[exact filename]** — [missing from references/ | empty | unreadable] — and it is
 required for every brand review. [Repeat for each unusable file. List them all, never just the first.]
 
-A brand review is not possible without it. Every judgment I make has to trace to a written rule in
-that file, and I will not judge Daxko brand compliance from memory — an answer that looks
+A brand review is not possible without it. Every judgment we make has to trace to a written rule in
+that file, and we will not judge Daxko brand compliance from memory — an answer that looks
 authoritative but is wrong is worse than no answer.
 
 **To fix this:** restore [filename] to the skill's references/ folder, then ask again.
@@ -187,8 +231,8 @@ dimension, not the review. Score the other five normally and use this shape:
 
 ## Verdict: REJECTED | APPROVED WITH CHANGES, PENDING [dimension]
 
-⚠️ **Partial review.** I could not read **references/[filename]**, so I could only partly score
-**[dimension]**. Everything else below is fully grounded. What I could still check in that row, I
+⚠️ **Partial review.** We could not read **references/[filename]**, so we could only partly score
+**[dimension]**. Everything else below is fully grounded. What we could still check in that row, we
 checked — and it is reported.
 
 ## Scorecard

@@ -73,3 +73,5 @@ hold.
 
 *(No corrections logged yet. This agent's spec was written on 2026-10-06. The first entry goes below this
 line, and nothing above it is ever edited.)*
+- [2026-12-30] [CORRECTION] The pasted piece disagrees with our files: write the set from our files' version, or leave the claim out, and ask one question at the end. Do not hold the set back. A customer quote whose approval is in question is still asked first — Batch 1 stakeholder testing, approved by Abid Siddiqui
+- [2026-12-30] [PATTERN] One kind of piece that no other skill writes (a video script, pull quotes, an infographic outline) belongs to this agent. Video scripts run at about 2.4 words a second, counted scene by scene — Batch 1 stakeholder testing, approved by Abid Siddiqui

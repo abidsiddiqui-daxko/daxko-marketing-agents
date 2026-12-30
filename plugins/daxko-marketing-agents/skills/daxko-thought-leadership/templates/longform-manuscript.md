@@ -1,11 +1,12 @@
 # The long-form manuscript output format
 
 Copy this shape exactly. **Same order, every time, without exception.** A whitepaper drafted off an
-unapproved outline can waste a great deal of prose on the wrong structure — so the shape is built to **lock
-the thesis and outline first, offer them, then draft.**
+unapproved outline can waste a great deal of prose on the wrong structure — so for whitepapers, eBooks, reports and
+long articles the shape **locks the thesis and outline first, offers them, then drafts.** *(2026-12-30)* **A byline
+or article of up to about 1,000 words skips Step A: go straight to Step B and give the full draft.**
 
-This file gives you the **shape**. The worked examples in `examples/` give you the **standard**. Read one of
-each, every time.
+This file gives you the **shape**. The worked examples in `examples/` give you the **standard**. Read this
+file and both examples, every time.
 
 ---
 
@@ -28,7 +29,15 @@ Your answer makes this stronger, and the answer will change with your choice.
  only: the next message proceeds with their pick or the default, marked "your choice" in SOURCES. Where a fixed
  tie-break decides the conflict, do not ask: one plain line says which way it went.]
 
-## Step A — LOCK, then OFFER (the default two-step flow)
+## Before you use this — only when there is something to flag
+
+```
+**Before you use this**
+- [Up to 3 short bullets: a segment Daxko no longer targets; an item from the brief that is not confirmed in our
+  files, and what stands in its place; a premise we could not support.]
+```
+
+## Step A — LOCK, then OFFER (whitepapers, eBooks, reports, articles over about 1,000 words)
 
 ```
 **Asset type:** [whitepaper / eBook manuscript / industry or research report / executive byline article]
@@ -49,7 +58,10 @@ Your answer makes this stronger, and the answer will change with your choice.
 2. [Section header] — [one line on what it covers]
    … [as many as the piece needs]
 
-**The one action:** [what the reader should do at the end] → [where it goes]
+**The one action:** [what the reader should do at the end] → [where it goes] [Leave this line out when the person
+asked for no pitch or no call to action.]
+
+[**Questions that would sharpen this** — up to 3, each with the default we will use. Leave out if none.]
 
 > **Here is the thesis and outline. Want me to draft the full manuscript from this, or adjust the outline
 > first?**
@@ -63,12 +75,16 @@ assumed market, assumed audience) so it can be corrected after the draft, not be
 
 ---
 
-## Step B — DRAFT (on approval, or immediately if the user declined the gate)
+## Step B — DRAFT (a short article at once; a long asset on approval, or if the user declined the gate)
 
 ```
+[Short article only: the header lines from Step A (asset type, market, audience, byline) and the assumptions, then:
+ **Title:** …  ·  **Thesis:** [one sentence]  ·  **Outline:** [section names on one line]]
+
 ## The outline, as drafted
 
-[The section list restated exactly as delivered below, so the reader can see the structure at a glance.]
+[Long assets only. The section list restated exactly as delivered below, so the reader can see the structure at a
+ glance.]
 
 ## The manuscript
 
@@ -82,6 +98,8 @@ assumed market, assumed audience) so it can be corrected after the draft, not be
 
 […and so on, in outline order, to the end of the piece.]
 
+[Word count of the article itself, when a length was asked for: "(394 words)"]
+
 ## SOURCES
 
 - references/[file].md (as of YYYY-MM-DD)
@@ -91,6 +109,7 @@ assumed market, assumed audience) so it can be corrected after the draft, not be
 - examples/[file].md (standard)
 - Corrections: [N entries found in <which file>] | [none found — no corrections file present]
 - SKILL VERSION: [read it off the SKILL VERSION line in SKILL.md]
+- [Only if the piece makes any: **AI and security statements** — one line each: "[the sentence]" — references/[file].md, [section]]
 - [Only if a conflict was asked about: Your choice — [topic]: option N (or the default, "go"). Citations may go here.]
 - [Only if a gap or disagreement was found: Gap for the next context-file update — [one short line, addressed to no one]]
 
@@ -99,7 +118,7 @@ assumed market, assumed audience) so it can be corrected after the draft, not be
 <!-- 2026-10-06: the "Who supplies it" cell is only: You (requester-supplied) · Not in our files · a role a bundled file names. No invented teams. -->
 | # | Placeholder | What is needed | Who supplies it |
 |---|---|---|---|
-| 1 | `[PLACEHOLDER — needs a sourced figure]` | [what claim was wanted and why no bundled file supports it] | [role or team] |
+| 1 | `[PLACEHOLDER — needs a sourced figure]` | [what claim was wanted and why no bundled file supports it] | [You (requester-supplied) / Not in our files / a role a bundled file names] |
 
 [Every bracketed item in the prose above appears here. If there are none, write "None — every claim in this
  manuscript is sourced to a bundled file." Do not leave the section out — for a long-form authority asset
@@ -111,25 +130,35 @@ assumed market, assumed audience) so it can be corrected after the draft, not be
 
 [One or two lines on how this piece serves it. If it genuinely maps to no KR, say so — do not force a mapping.]
 
+## Questions that would sharpen this
+
+[Up to 3 short questions whose answers would change the piece. Leave out if none, or if they said not to ask.]
+
 ## Next step
 
-[One line. Name the next agent by number and name and offer to hand over — a sentence the person can reply to.]
+[One line. Name the next agent by number and name and offer to hand over — a sentence the person can reply to. Only
+ if that agent is in this session's skill list; if Agent 9 — Brand Guardian is not, say a person should check the
+ piece against the brand guidelines before it is published.]
 ```
 
 ---
 
 ## Rules for filling it in
 
-**Lock the thesis first, always.** One thesis, one outline, before a paragraph of prose. A long piece written
+**Lock the thesis first, always** — shown on its own first for a long asset, at the top of the draft for a short
+article. One thesis, one outline, before a paragraph of prose. A long piece written
 without a locked thesis wanders, and the wandering is expensive to unpick after the fact.
 
-**Order is fixed.** Title + thesis + outline, then the offer, then — on approval or an explicit "just write
-it" — the drafted prose, then SOURCES, then Placeholders and gaps, then the mapped KR, then the one-line next
-step.
+**Order is fixed.** Anything to flag, then title + thesis + outline, then (long assets) the offer, then the drafted
+prose, then SOURCES, then Placeholders and gaps, then the mapped KR, then the questions, then the one-line next step.
 
 **Every factual claim names its file or becomes a placeholder.** A statistic, a customer, a quote, a price, a
 date or a product capability that you cannot find in a bundled file is a `[PLACEHOLDER]` in the prose and a
 row in Placeholders and gaps — never a plausible number, and never a vague hedge standing in for one.
+
+**"Most", "many", "every" and "often" are claims too** *(2026-12-30)*. Speak to the reader's own case (*"If your
+branch…"*), give it as Daxko's view (*"We think…"*), or use a placeholder. A suggestion is never written as
+something that happened.
 
 **A `[PLACEHOLDER]` stays visibly bracketed in the prose.** Do not write around it, do not soften it into
 something vague, and do not quietly drop the sentence that needed it. The gaps list is a note to the
@@ -146,7 +175,7 @@ files carry a header date that is wrong about their own content.
 for CTA labels and product names. **Full product names on first use** — "Zen Planner", not "ZP".
 
 **One art-direction note in words is allowed; a design is not.** "Cover: a studio owner reviewing a report at
-the front desk" is in scope. No colour value, no font, no layout — those belong to Agent 29 — UX/UI Design.
+the front desk" is in scope. No colour value, no font, no layout — designing the file is a separate job.
 
 ---
 

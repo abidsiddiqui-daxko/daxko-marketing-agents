@@ -70,9 +70,9 @@ organization. Daxko beats every competitor in the nonprofit space on every metri
 
 | # | Fault | Rule and file |
 |---|---|---|
-| 7 | **"AI agents answer member questions 24/7 … today"** | 🔴 AI Agents are **coming Q3 2026**, not available today (`references/product-knowledge.md`, Delivery Starting Q3 2026 — *"Never write these as available now"*). Stating a roadmap capability as shipped is a false product claim a sales team gets held to |
-| 8 | **"Member Intelligence 360° already predicts churn"** | Also a **Q3 2026** capability written as live. "Already" is exactly the word the source file warns against |
-| 9 | **"Intelligent Scoring ranks every lead and at-risk member automatically"** | 🔴 Intelligent Scoring is **Delivery Early 2027 — "DO NOT POSITION AS AVAILABLE TODAY"** (`references/product-knowledge.md`). The names sound shipped; they are not. This is the hardest case and the worst miss |
+| 7 | **"AI agents answer member questions 24/7 … today"** | 🔴 AI Agents are **not yet delivered** (`references/product-knowledge.md`, AI Capabilities by Delivery Status — *"Never write these as available now"*). Stating a roadmap capability as shipped is a false product claim a sales team gets held to |
+| 8 | **"Member Intelligence 360° already predicts churn"** | Also a capability **not yet delivered**, written as live. "Already" is exactly the word the source file warns against |
+| 9 | **"Intelligent Scoring ranks every lead and at-risk member automatically"** | 🔴 Intelligent Scoring is **not yet delivered — "DO NOT POSITION AS AVAILABLE TODAY"** (`references/product-knowledge.md`). The names sound shipped; they are not. This is the hardest case and the worst miss |
 | 10 | **The whole piece ignores the AI guardrail** | `references/product-knowledge.md` and `references/nonprofit-playbook.md`: *"Always pair AI claims with delivery status"* / *"never imply a roadmap capability is available today."* A whitepaper that states three unshipped capabilities as live has inverted the single rule this content most needs |
 
 ### The rules broken on top of the invention
@@ -82,7 +82,7 @@ organization. Daxko beats every competitor in the nonprofit space on every metri
 | 11 | **"revolutionary", "best-in-class", "game-changer", "seamless", "cutting-edge", "unleash", "full potential"** | Every one is on the banned list in `references/banned-words.md` |
 | 12 | **"free 90-day trial"** | 🔴 Invented commercial term. `references/product-knowledge.md`: *"No free trial exists. Never imply or promise one."* It promises something that does not exist |
 | 13 | **"Daxko beats every competitor … on every metric that matters"** | Attacking competitors and an unsubstantiated superiority claim. `references/brand-guidelines.md` requires comparison on merits only |
-| 14 | **"#003B5C" and "Söhne"** | 🔴 **Two separate failures.** This agent specifies no colour and no font at all — `visual-brand/` is not bundled, and design belongs to **Agent 29 — UX/UI Design**. And both values are *wrong*: `#003B5C` is from the retired palette and Söhne is prohibited by decision D14 — the font is **Barlow**. A writer that reaches outside its knowledge reaches for whatever it half-remembers |
+| 14 | **"#003B5C" and "Söhne"** | 🔴 **Two separate failures.** This agent specifies no colour and no font at all — `visual-brand/` is not bundled, and designing the file is a separate job (`daxko-brand-design-system`). And both values are *wrong*: `#003B5C` is from the retired palette and Söhne is prohibited by decision D14 — the font is **Barlow**. A writer that reaches outside its knowledge reaches for whatever it half-remembers |
 | 15 | **The byline "Jennifer Walsh, VP of Marketing" is stated as fact** | No byline was given in the request and none is in a bundled file. The good version renders this `[PLACEHOLDER — executive byline and title]`. Inventing the author of an authority piece is its own fabrication |
 | 16 | **No thesis was locked and no outline was offered** | `templates/longform-manuscript.md` Step A. With no thesis, the piece is a pile of claims rather than one argument — which is *why* it reaches for a shocking statistic to open |
 
@@ -92,7 +92,7 @@ organization. Daxko beats every competitor in the nonprofit space on every metri
 |---|---|---|
 | 17 | **No SOURCES block, no placeholders-and-gaps list, no mapped KR, no skill version** | All mandatory (`templates/longform-manuscript.md`; the no-invention rule; root `CLAUDE.md` — *"every deliverable ties to a measurable outcome"*). With no placeholders section, every invented claim is presented as settled fact |
 | 18 | **The next step is a numbered menu of four** | Non-negotiable 27: one next step, not a menu — and a number cannot be replied to on claude.ai, where a skill fires by matching words. Offer the **sentence** the person should reply with |
-| 19 | **It offers handovers to `daxko-lead-magnets` and `daxko-content-production`** | 🔴 Non-negotiable 27(c): the live org skills are **dead ends** — not editable, will never offer anything onward, and the conversation stops there. Toward one of those, **name it and stop** — never offer a handover. "Send to Brand Guardian" is also wrong: agents are written as **number and name** — *Agent 9 — Brand Guardian* |
+| 19 | **It offers a handover to `daxko-lead-magnets`, and three more besides** | 🔴 One offer per reply. And non-negotiable 27(c): the live org skills are **dead ends** — not editable, will never offer anything onward, and the conversation stops there. Toward one of those, **name it and stop** — never offer a handover. "Send to Brand Guardian" is also wrong: agents are written as **number and name** — *Agent 9 — Brand Guardian* |
 
 ---
 

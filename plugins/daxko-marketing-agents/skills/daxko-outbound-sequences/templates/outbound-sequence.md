@@ -1,6 +1,6 @@
 # Template — Daxko outbound sequence (Agent 19 — BDR/AM Sequence Builder)
 
-> SKILL VERSION: 1.10.1 · Shape only. Fill from Daxko's files and the person's answers; never from the examples.
+> SKILL VERSION: 1.11.0 · Shape only. Fill from Daxko's files and the person's answers; never from the examples.
 
 ---
 
@@ -103,4 +103,4 @@ Source of each claim [file, section] · proof gaps · weak spots on file · self
 Run the draft copy through Agent 9 — Brand Guardian before it goes out.
 
 ## SOURCES
-[files and sections opened · each `as_of` from MANIFEST · corrections file · "as pasted, this chat only"] · SKILL VERSION: 1.10.1 · No web search or connector was used. Nothing was sent, enrolled, loaded or changed.
+[files and sections opened · each `as_of` from MANIFEST · corrections file · "as pasted, this chat only"] · SKILL VERSION: 1.11.0 · No web search or connector was used. Nothing was sent, enrolled, loaded or changed.

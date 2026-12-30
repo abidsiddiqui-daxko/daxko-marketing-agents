@@ -55,3 +55,6 @@ dates or unreleased capabilities are the most valuable entries this file can hol
 
 *(No corrections logged yet. This agent was built on 2026-09-17. The first entry goes below this
 line, and nothing above it is ever edited.)*
+- [2026-12-30] [CORRECTION] The Engage Pro figures +391% and +26% have no source, period or audience on file: keep them out of Daxko Engage Pro AI copy and all Nonprofit copy until they are sourced. A result proves only what it was measured on — Batch 1 stakeholder testing, approved by Abid Siddiqui
+- [2026-12-30] [PATTERN] Read every finished piece again before filling in the consistency table: each piece must come back to the core message, and a blog post runs 700 to 900 words — Batch 1 stakeholder testing, approved by Abid Siddiqui
+- [2026-12-30] [PREFERENCE] Answer first, then up to 3 short questions; stop first only when there is nothing to work with, or where this skill says ASK FIRST. Never open with what you are reading or about to do — Batch 1 stakeholder testing, approved by Abid Siddiqui

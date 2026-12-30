@@ -40,9 +40,13 @@ it."** That is deliberate.
 6. **SOURCES** — every Daxko document it used, with its date, and which version of the skill answered.
 7. **One next step** — a single sentence you can reply to.
 
-**It may ask you one short set of questions — once — if something that changes the whole plan is unclear**,
-such as which goal you mean. Each question comes with a suggested answer; reply **"yes"** to accept them all.
-Whatever you reply, the plan comes next. If you would rather skip the questions, say **"just plan it"**.
+**You get the plan first, then up to 3 questions** whose answers would make it better. It stops to ask before
+planning only when there is nothing to plan against: no goal it can find, no objectives for the period, two
+Daxko files that disagree, or an approver our files don't name. If you would rather skip the questions, say
+**"just plan it"**.
+
+**You can paste numbers.** It uses them as yours, shows simple sums such as coverage and the gap, and marks them
+"not checked". It does not say whether a goal is on track.
 
 ---
 
@@ -66,14 +70,14 @@ Whatever you reply, the plan comes next. If you would rather skip the questions,
 
 | Ask | Who owns it |
 |---|---|
-| Say whether a goal is on track, at risk or off track; read your numbers; "how did Q3 go" | **Agent 18 — Marketing Performance** (`daxko-marketing-performance`) — paste your numbers there. This agent will plan from its reading |
+| Say whether a goal is on track, at risk or off track; analyse a results export; "how did Q3 go" | **Agent 18 — Marketing Performance** (`daxko-marketing-performance`) |
 | Put the plan into Asana as tasks | Nobody yet — **Agent 75 — Asana Task Automation** is not built. It will lay the plan out as a list you can paste in yourself |
 | Set up OKRs, a roadmap or a tracker in Airtable | `airtable:product-ops` |
 | Design or read a single A/B test | `daxko-ab-test-setup` |
-| Decide content topics or an editorial calendar | `daxko-content-strategy` |
+| Decide content topics or an editorial calendar | **Agent 10 — Content Strategy** (`daxko-content-planner`) |
 | Plan a product launch | `daxko-launch-strategy` |
-| Write a campaign brief or messaging for one market | **Agent 63 — Non-Profit Campaign & Content Strategist**, **Agent 64 — Club Campaign & Content Strategist**, **Agent 65 — Boutique Campaign & Content Strategist** — not built yet |
-| Set or move a budget | **Agent 71 — Budget Reallocation** — not built yet. Money is always a human decision |
+| Write a campaign brief or messaging for one market | **Agent 63 — Non-Profit Campaign & Content Strategist**, **Agent 64 — Club Campaign & Content Strategist**, **Agent 65 — Boutique Campaign & Content Strategist** (`daxko-campaign-brief`) |
+| Set or move a budget | Money is always a human decision. For a Digital Services client's ad budget: **Agent 71 — Budget Reallocation** (`daxko-budget-reallocation`) |
 | Check an AI agent or automation build for compliance | `daxko-agent-safe-harbor` |
 | Remind you or check in on the plan later | Nobody — it runs only when you ask, and never promises a check-in |
 | Turn the plan into a spreadsheet, deck or document | `xlsx`, `pptx`, `ppt-designer`, `docx` |
@@ -88,7 +92,7 @@ It also declines:
   people. It tells you which field to remove, without repeating any of the values. A named customer
   organisation is fine.
 
-**And three things it never does:** it reads no numbers into a status, it fetches nothing from any system,
+**And three things it never does:** it turns no number into a status, it fetches nothing from any system,
 and **it writes into no system** — no Asana task, no Airtable record, no file. Everything stays in the chat
 for a human to review, change and approve.
 
@@ -111,13 +115,13 @@ hand to today are all live:
 
 | Agent | When |
 |---|---|
-| **Agent 18 — Marketing Performance** | You asked where a goal stands, or pasted numbers to be read |
+| **Agent 18 — Marketing Performance** | You asked where a goal stands, or pasted results alongside your plan request |
 | **Agent 9 — Brand Guardian** | The plan is going outside Daxko — to a customer, partner or client |
 | **Agent 13 — Content Production** | A plan item needs copy — short pieces or a matched set |
 | **Agent 11 — Thought Leadership & Long-Form** | A plan item needs a whitepaper, eBook, research report or executive article |
 
-It names other owners — including agents that are not built yet — but never offers to hand to them, and
-never gives a date for an agent that does not exist.
+It names the other Daxko agents that own related jobs, and never gives a date for an agent that does not
+exist.
 
 ---
 

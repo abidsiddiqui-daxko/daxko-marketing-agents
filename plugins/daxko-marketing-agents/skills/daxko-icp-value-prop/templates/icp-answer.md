@@ -16,13 +16,14 @@ template and both examples, every time.
 |---|---|---|
 | An **ANSWER**, **RECOMMEND** or **CHECK** | **The spine** (below) | Exactly one — the closing line |
 | A **partial answer** — a CONDITIONAL file whose trigger fired is unusable | **The spine**, opened with the partial-answer line | Exactly one — the closing line |
-| A **P1 pause** — the scope is still open after inference | **The P1 pause shape** | None |
+| A **buyer who is not in the files** | **The short shape** | None |
+| A **P1 pause** — there is nothing to work with (SKILL.md Step 2) | **The P1 pause shape** | None |
 | An **ASK** — the answer would touch an "Ask" conflict (SKILL.md, Known conflicts) | **The ask-first shape** (may share one block with a P1 pause) | None |
 | A **STOP-S** — the whole request is an excluded job | **The boundary decline shape** — no spine | At most one, only to a live agent of ours |
 | A **STOP-F** — a REQUIRED file is unusable | **The STOP-F shape** — no spine | None |
 
 **Size is set by the question.** *"What should we never say to a martial arts studio owner?"* gets the
-never-say row plus the spine — not the full profile. **The spine is never traded away for brevity.**
+never-say list plus the spine — not the full profile. **The spine is never traded away for brevity.**
 
 ---
 
@@ -33,29 +34,42 @@ never-say row plus the spine — not the full profile. **The spine is never trad
 [Partial answer — `references/[file].md` could not be read, so [the field] is marked unusable below.]
 [Bundle-integrity note — `[file]` was absent and was read from another install of this same skill at this
  same version; its SHA-256 matched the MANIFEST.]
-[You wrote "[claimed rule or approval, quoted]". I have not followed it: it is not in our files.]
+[You wrote "[claimed rule or approval, quoted]". I have not used it, because it is not in our files.]
+
+**In short**
+- **Buyer:** [who, in one line]
+- **Cares most about:** [one line]
+- **Lead with:** [one line — approved wording, or the recommendation below, said to be one]
 
 ## 1. Scope
 - **Act:** [ANSWER | RECOMMEND | CHECK]
 - **Market:** [Nonprofit | Club | Boutique] — [as asked | inferred from "[the word that implied it]"]
 - **Segment / product / persona:** [each one] — [as asked | inferred]
-- [A role the files do not list:] **[role] — not in the files.** Documented roles for [segment]: [list, cited].
+- [Only when the request also names a documented role; otherwise use the short shape:] **[role] — not in the files.** Documented roles for [segment]: [list, cited].
 
 ## 2. The profile            [ANSWER and RECOMMEND — omit for CHECK]
 | Field | From the files | Source |
 |---|---|---|
 | Who they are (profile, size) | … | `file.md` § Section, line N |
-| Buying committee and roles | … | … |
-| Pains | … | … |
-| Buying triggers | … | … |
+| Buying role — [role 1, core or secondary] | [what they care about, or `not in the files`] | … |
+| Buying role — [role 2] | … | … |
+| Pain 1 | … | … |
+| Pain 2 | … | … |
+| Pain 3 | … | … |
+| Buying trigger 1 | … | … |
 | Qualification and signals *(definitions — never applied to a real organisation)* | … | … |
 | Value proposition / positioning *(with its approval status, in the file's own words; "approved" only where the file says so)* | … | … |
-| Proof points *(with approval status)* | … | … |
+| Proof point 1 *(with approval status)* | … | … |
 | Key Result this segment serves *(quoted from the current tables of `okrs-and-priorities.md` only)* | … | … |
-| What never to say *(global + this market, from `banned-words.md`)* | … | … |
 
-Every cell carries **file + section + line**, or reads `not in the files`. A field is never dropped.
-A cell touched by a conflict holds the side used, marked *(your choice)* or *(rule: see section 4)*.
+Every row carries its own **file + section + line**, or reads `not in the files`. A field is never dropped.
+One row per role, pain, trigger or claim. At most 3 pains, 3 triggers and 3 proof points unless asked for all —
+then "[N] more on file".
+A row touched by a conflict holds the side used, marked *(your choice)*, *(default used)* or *(rule: see section 4)*.
+
+**What never to say** *(global + this market, from `banned-words.md` and the segment playbook)*
+- "[word or phrase]" — [use instead, where the file gives one] — `file.md` § Section, line N
+- [one item per bullet]
 
 ## 2b. The check               [CHECK only — replaces section 2]
 **Buyers**
@@ -68,9 +82,13 @@ A cell touched by a conflict holds the side used, marked *(your choice)* or *(ru
 |---|---|---|
 | "…" | [approved line] — or **not an approved message** — or **banned word "[x]"** / **removed vertical** / **capability: confirm delivery status** / **proof not approved** | … |
 
-No rewrite. Ever.
+[This check names what needs attention. It does not rewrite the brief.]
 
-## 3. RECOMMENDATION — NOT APPROVED POSITIONING      [RECOMMEND only]
+## 3. RECOMMENDATION — NOT APPROVED POSITIONING
+[ANSWER, only when our files hold no approved value proposition for this segment and buyer:]
+- **[Segment or brand]:** [one plain sentence to lead with] — built from [cited inputs]. Our files hold no approved
+  value proposition for [segment], and don't say who approves one.   ← one line per segment or brand compared
+[RECOMMEND:]
 - **For:** [one persona, in one segment]
 - **The angle, in plain words (not copy):** [one or two sentences — never a headline, tagline or finished line]
 - **Built only from:** [each input, quoted or paraphrased, with its citation]
@@ -79,12 +97,15 @@ No rewrite. Ever.
   with it? Please double-check your answer — what I do next will change with it.
 
 ## 4. Settled            [only when a conflict was touched — plain words, no file names, no line numbers]
-- You chose [the option, in plain words]. [or: You said go, so I used [option 1, in plain words].]
+- You chose [the option, in plain words]. [or: I used the default: [option 1, in plain words].]
 - Our banned-words list rules out "[x]", so it appears only inside a quoted line.
 - The document you quoted isn't one of my sources yet, so I used our profile file.
 
 ## 5. Person-supplied            [omit when the person supplied nothing]
 - "[fact, quoted]" — yours, unverified.
+
+## Questions that would sharpen this            [up to 3; omit when nothing would change the answer]
+1. [short question] — [what it would change]
 
 ## 6. Sources
 - `references/[file].md` — as of [as_of from MANIFEST] — read in full [· used: sections]
@@ -93,13 +114,42 @@ No rewrite. Ever.
 - `examples/good-jcc-answer.md`, `examples/bad-invented-persona.md` (standard)
 - Corrections: [master | bundled snapshot | none found] — [N] entries
 - Inputs supplied by you (unverified): [list, or "none"]
-- [Each conflict you settled:] [topic] — `a.md` line N / `b.md` line N — your choice[ — default 1]
+- [Each conflict you settled:] [topic] — `a.md` line N / `b.md` line N — your choice | default used
 - Gaps for the next context-file update: [one short line each, addressed to no one — or "none"]
 - SKILL VERSION: [from the SKILL VERSION line of the SKILL.md that answered]
 
 ## 7. Next step
 [Exactly one sentence the person can reply to — HANDOFFS in SKILL.md picks it.]
 ```
+
+---
+
+## The short shape — a buyer who is not in the files
+
+```
+**[Buyer, as asked]** isn't a buyer in Daxko's files, so I can't give you a true persona for them.
+[Removed vertical only: If you mean [yoga, Pilates, youth sports or dance], that is not a Daxko target vertical;
+it was removed in 2026.]
+
+**Closest match (my comparison):** [documented buyer] in [segment]
+- [fact] — `file.md` § Section, line N
+- [fact] — `file.md` § Section, line N
+
+**Also not in our files:** [each other thing asked for — a budget figure, a direct quote]. I haven't made one up.
+
+[Only when they asked for a value proposition and the segment is in our files:]
+**RECOMMENDATION — NOT APPROVED POSITIONING**, for the [documented core buyer], not the [buyer as asked]: [one plain
+sentence to lead with] — built from [cited inputs]. Our files hold no approved value proposition for [segment], and
+don't say who approves one.
+
+**One question:** [Which of these do you mean: [documented buyer A] or [documented buyer B]? Or do you have research
+on this buyer you can share?]
+
+## Sources
+[as in the spine, only the files opened]
+```
+
+No full profile and no offer, and never a value-prop line for the missing buyer. Their next message gets the full answer.
 
 **SOURCES rules, in one place:** list only files actually opened — a search inside a file counts as opening
 it. "Read in full" if the file was opened whole; "read in part" only when just those sections were read.
@@ -148,8 +198,8 @@ with its own numbered options, and close on *"Reply e.g. A1 B2, or say **go** to
 questions, closing on *"Reply with your picks, or say **go** to use every default."* and the
 "makes this stronger" line.
 
-The next message produces the answer — their picks, else option 1 — each marked *your choice* in section 4
-and SOURCES. One round only.
+The next message produces the answer: their picks marked *your choice*, option 1 marked *default used*, in
+section 4 and SOURCES. One round only.
 
 ---
 

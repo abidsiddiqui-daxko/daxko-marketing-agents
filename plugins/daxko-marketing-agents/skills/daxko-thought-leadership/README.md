@@ -25,7 +25,10 @@ sell today and a promise you cannot.
 
 ## What you get back
 
-It works in two steps, and the first one is quick:
+**Ask for a byline or an article of up to about 1,000 words and you get the full draft straight away**, with visible
+placeholders where a fact is missing and up to 3 questions at the end. *(2026-12-30)*
+
+A whitepaper, eBook or report works in two steps, and the first one is quick:
 
 1. **It locks the thesis and outline first**, and offers them to you — *"here is the thesis and outline; want
    me to draft the full manuscript, or adjust the outline first?"* If you would rather it just wrote the whole
@@ -61,12 +64,12 @@ It works in two steps, and the first one is quick:
 |---|---|
 | A **set** of short assets from one message — social, email, ads, landing page | **Agent 13 — Content Production** (`daxko-content-production`) |
 | Plan, gate or distribute a lead magnet — an email-capture offer, or what to give away for emails | `daxko-lead-magnets` |
-| A search-optimized blog post or article | **Agent 12 — Blog & Article** / `daxko-ai-seo` |
+| A search-optimized blog post or article | **Agent 12 — Blog & Article** (`daxko-blog-writer`) |
 | Slice one finished piece into many derived formats | **Agent 14 — Content Repurposing** |
-| Decide what to write about — topics, gaps, the editorial calendar | **Agent 10 — Content Strategy** / `daxko-content-strategy` |
+| Decide what to write about — topics, gaps, the editorial calendar | **Agent 10 — Content Strategy** (`daxko-content-planner`) |
 | Copy for one named product brand or vertical audience | `daxko-nonprofit-copywriter`, `club-automation-copywriter`, `zen-planner-copywriter` |
 | Judge whether the draft is on brand, or approve it to publish | **Agent 9 — Brand Guardian** |
-| Design, lay out or format the finished file | **Agent 29 — UX/UI Design**, and `docx` / `pdf` / `pptx` / `ppt-designer` |
+| Design or format the finished file | `daxko-brand-design-system`, and `docx` / `pdf` / `pptx` / `ppt-designer` |
 
 It will write an **art-direction note in words** — "cover: a studio owner reviewing a report at the front
 desk" — but no colour, no font and no layout; those belong to the designer.
@@ -85,14 +88,13 @@ schedule, send, gate or design anything.
 ## How it hands off
 
 Every manuscript ends with **one next step**, offered as a sentence you can reply to. The default, on every
-piece, is a brand check:
+piece, is a brand check, if Agent 9 — Brand Guardian is switched on in your chat:
 
 > *"Want me to send this to Agent 9 — Brand Guardian for a brand check before you publish?"*
 
 Say yes and Agent 9 — Brand Guardian picks the manuscript up in the same chat. A long-form authority piece is
 external content, and every external piece gets a brand check before it goes out. From there it can also go to
-**Agent 13 — Content Production** to be spun into a launch set, to **Agent 29 — UX/UI Design** to be designed,
-or to **Agent 10 — Content Strategy** to decide what to write next.
+**Agent 13 — Content Production** to be spun into a launch set, or to **Agent 10 — Content Strategy** to decide what to write next.
 
 ---
 

@@ -25,7 +25,7 @@ not the dropdown.
 
 **Reviewing:** copy · **Market:** **nonprofit — inferred from the content, not from the label.**
 The submitter labelled this `club — commercial gyms`, but the copy addresses a YMCA's mission, its
-branches, its board and the community it serves. Every one of those is nonprofit-native. I reviewed
+branches, its board and the community it serves. Every one of those is nonprofit-native. We reviewed
 against nonprofit. If the club label is genuinely correct, see the note at the end — the verdict
 changes completely and the piece needs rewriting rather than editing.
 
@@ -41,7 +41,7 @@ are absolute nonprofit bans.)*
 |---|---|---|
 | Voice and tone | pass | Mission-first, board-trust framing, community outcomes — correct nonprofit register |
 | Terminology and naming | fail | "Together, we strengthen…" is a banned "[x], together" construction; "gym" is banned in nonprofit content |
-| Visual identity | pass | not assessable — no visual elements |
+| Visual identity | not assessed | Text only, no visuals supplied |
 | Audience fit | pass | Speaks to a YMCA executive and board in their own language — mission, branches, directors |
 | Claims and proof | pass | No Daxko performance claim is made, so none requires sourcing |
 | Call-to-action clarity | pass | One CTA, "Talk to our team" is an approved replacement, no urgency |
@@ -84,8 +84,8 @@ Then this is not an editing job. Against club rules the verdict is `REJECTED` an
 | Audience fit | fail | Club buyers are Owner/Operator, GM, VP Ops/COO, CFO — not a Y executive and board — `references/master-icps.md` |
 | Claims and proof | fail | Club voice is metrics-first; "Generic operational claims without metrics" is a Club ban — `references/banned-words.md` |
 
-**Tell me which it is and I will re-review.** If it is club, this needs new copy from **Agent 13 —
-Content Production**, not edits from me.
+**Tell us which it is and we will re-review.** If it is club, this needs new copy from **Agent 13 —
+Content Production**, not edits from us.
 
 ## SOURCES
 
@@ -105,6 +105,7 @@ Content Production**, not edits from me.
 |---|---|
 | **Evidence beats the label** | The content decides the market. The label is a hint that can be wrong |
 | **The mismatch is stated in one line at the top** | The submitter learns their label is the problem, not their writing |
+| **The edits are given straight away** | Only the label is wrong: the product named (Daxko Operations) and the audience agree. If the person had named a brand that does not serve this audience (say, Zen Planner), the first line would ask which is right and the edits would wait |
 | **Both readings are given** | The "if the club label is correct" table lets a human settle it in one reply, instead of a second round of review |
 | **`150 years` is NOT flagged** | It is the customer's own history, not a Daxko performance claim. Only Daxko's figures need a bundled source — `references/brand-guidelines.md` covers claims about Daxko, not facts about the customer |
 | **Mission language is NOT flagged** | In nonprofit it is *required*. The same words would be a `fail` in club. This is why getting the market right comes before everything else |

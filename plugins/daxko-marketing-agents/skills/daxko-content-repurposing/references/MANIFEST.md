@@ -5,7 +5,7 @@
 > file to decide whether this bundled copy has gone stale. Edit a row by hand and the drift becomes
 > invisible.
 
-**Generated:** 2026-10-06 · **Agent:** Agent 14 — Content Repurposing · **Skill:** `daxko-content-repurposing` · **Skill version:** 1.10.1 · **Publication state: PUBLISHED in v1.7.16 (2026-10-12)** · **Refreshed:** 2026-11-02 (v1.7.20 — nonprofit segment-language files re-bundled)
+**Generated:** 2026-10-06 · **Agent:** Agent 14 — Content Repurposing · **Skill:** `daxko-content-repurposing` · **Skill version:** 1.11.0 · **Publication state: PUBLISHED in v1.7.16 (2026-10-12)** · **Refreshed:** 2026-11-02 (v1.7.20 — nonprofit segment-language files re-bundled)
 
 > ⚠️ **On that version number.** This skill was built on 2026-10-06 and has **not** shipped. 1.7.14 is the version of
 > the plugin it will join, written here so the three version lines agree from the start. The skill never prints a
@@ -47,7 +47,7 @@
 | `boutique-martial-arts-playbook.md` | `verticals/boutique-martial-arts-playbook.md` | `d4a962cca09201f8af363e95d9ae3eb74d2b5194612eb05157f13441f0bb3a48` | verbatim | 2026-10-06 | **2026-09-22** | 16 KB |
 | `boutique-functional-fitness.md` | `verticals/boutique-functional-fitness.md` | `3bca2d59fdd40fcdf4e72cfc6b2f34fcbd458521a235beefd05acbda5d960c99` | verbatim | 2026-10-06 | 2026-10-05 | 24 KB |
 | `club-sss-revenue-model.md` | `verticals/club-sss-revenue-model.md` | `9098c23bb01470232f82020cd288b6aeb2cdca6d9b29c59e3abf9bb30048fde1` | verbatim | 2026-10-06 | **2026-09-22** | 11 KB |
-| `corrections-snapshot.md` | `learnings/agent-14-content-repurposing.md` | `3b4837bbeff3732af58539d9f3e026d907352202fd51ec935a415a1d1258222a` | converted | 2026-10-12 | 2026-10-06 | 5 KB |
+| `corrections-snapshot.md` | `learnings/agent-14-content-repurposing.md` | `9c70e5f4637766260f42a36a65443581340331308f916b598f42beb495ec644f` | converted | 2026-12-30 | 2026-12-30 | 5 KB |
 | `segment-language-guide.md` | `knowledge-base/segment-language-guide.md` | `1799dd394853887e7f9aa0e17b05db2ebbd3b76b85557f16ba754d9cb3f641cc` | verbatim | 2026-11-02 | **2026-11-02** | 22 KB |
 
 **20 rows.** `MANIFEST.md` has no row for itself — it is the index, not bundled knowledge. Any both-directions

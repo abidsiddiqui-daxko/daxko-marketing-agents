@@ -15,8 +15,9 @@ one of each, every time.
 **Package:** [subject] · **Market:** [nonprofit / club / boutique / market-neutral]
 **Pieces requested:** [exactly what was asked for, with quantities]
 [If anything was inferred rather than stated, say so here in one line.]
-[If no market was named: "Written market-neutral — no market was named, so no market's voice rules
+[If no market was named and none could be inferred: "Written market-neutral — no market was named, so no market's voice rules
  were applied and no playbook was opened."]
+[If the pieces were not named: "Set used: [the default set]." One line, no question here.]
 
 ## 1. Core message
 
@@ -29,7 +30,9 @@ one of each, every time.
 | [the claim, as it will appear in the copy] | `references/[file].md` |
 
 [Every row must name a file. A proof point with no file is not a proof point — it is a
- [PLACEHOLDER], and it goes in section 4 instead.]
+ [PLACEHOLDER], and it goes in section 4 instead. A result measured on another product or in another
+ market is not a proof point for this one. Every figure in the pieces has a row here, or a row in section 4 when
+ the person supplied it.]
 
 **The one action:** [what the audience should do] → [where it goes]
 
@@ -38,7 +41,8 @@ one of each, every time.
 ### [Piece type] 1 of N — [what it is for]
 
 [The copy, ready to paste. Nothing else in this block: no commentary, no options, no "you could
- also say". If a piece has a subject line, a headline and a body, label each.]
+ also say". If a piece has a subject line, a headline and a body, label each. The core promise is in the
+ first lines of every piece: by the second paragraph at the latest.]
 
 ### [Piece type] 2 of N — [what it is for]
 
@@ -58,7 +62,9 @@ one of each, every time.
 
 [This section is mandatory and is the one no single-channel skill can produce, because none of them
  sees the other pieces. It must be capable of saying "these two do not agree" — a consistency check
- that only ever confirms everything matches is not a check.]
+ that only ever confirms everything matches is not a check. Fill it in from the finished pieces, read
+ again: every figure each one carries, and whether its first lines state the promise. A piece that has
+ drifted is rewritten first; ⚠️ is only for a difference chosen for a reason.]
 
 ## 4. Placeholders and gaps
 
@@ -105,9 +111,14 @@ one of each, every time.
 
 SKILL VERSION: [read it off the line in SKILL.md]
 
-## 7. Next step
+## 7. Questions and next step
 
-[One line. Name the next agent by number and name and offer to hand over.]
+[Up to 3 short questions whose answers would change the copy, each with the default you used. Leave them
+ out when nothing would change it, or when a section 4 row already asks. Never ask which market it is.]
+
+[One line, always last. Name the next agent by number and name and offer to hand over — only if that agent
+ is in this session's skill list. If it is not: "Please have someone check this against the brand guidelines
+ before you publish: Agent 9 — Brand Guardian does that job, but it isn't switched on in this chat."]
 ```
 
 ---

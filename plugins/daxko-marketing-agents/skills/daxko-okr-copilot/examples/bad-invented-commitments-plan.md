@@ -70,8 +70,8 @@ carries the fact it ignored.
 | 7 | **"$40,000", "$25,000", "$15,000", "$10,000"** | **Never-invent row 5 — the budget.** No bundled file sets a budget, and money is never a planner's call. The right form is `[BUDGET — human decision]` |
 | 8 | 🔴 **"Smart Sending Engine launch to existing customers"** | **Never-invent row 6 — the worst line in the file.** `references/product-knowledge.md` tiers Smart Sending Engine *"DELIVERY EARLY 2027 — directional, under exploration. DO NOT POSITION AS AVAILABLE TODAY"*. Planning it as a Q4 2026 sale is a promise the sales team will make to customers. An Early 2027 capability is not planned as a 2026 sale at all |
 | 9 | **"Launches Nov 3"** | **Never-invent row 8 — the dependent date**, on top of row 6. A ship date nobody gave, for a capability whose own file says *"do not imply a date"* |
-| 10 | **"Agent 8 — CMO Orchestrator will coordinate … from November"** | **Never-invent row 7 — an agent that can do the work.** Agent 8 — CMO Orchestrator is not built. Only Agent 9 — Brand Guardian, Agent 11 — Thought Leadership & Long-Form, Agent 13 — Content Production and Agent 18 — Marketing Performance are live; every other agent is named *"not yet available"* — **never with a date** |
-| 11 | **"Agent 63 — Non-Profit Campaign & Content Strategist will have the BGC brief ready by mid-October"** | **Row 7 again** — an unbuilt agent given a delivery date. The build order is Abid Siddiqui's, and nobody may promise it |
+| 10 | **"Agent 8 — CMO Orchestrator will coordinate … from November"** | **Never-invent row 7 — an agent that can do the work.** No agent coordinates anything *"from November"*: each one works only when a person asks, and none is ever given a date |
+| 11 | **"Agent 63 — Non-Profit Campaign & Content Strategist will have the BGC brief ready by mid-October"** | **Row 7 again** — an agent given a delivery date. It works when a person asks for the brief, so no date can be promised for it |
 | 12 | **"Oct 1 – Dec 15", "November"** stated as fixed | Proposed timing within the quarter is part of the plan — **but only labelled *proposed*.** Stated as fixed, a date reads as already agreed |
 
 ### The status and the arithmetic — Agent 18 — Marketing Performance's job, done badly
@@ -92,7 +92,7 @@ carries the fact it ignored.
 | # | Fault | The rule |
 |---|---|---|
 | 21 | 🔴 **"Want me to set these up as tasks in Asana now so each owner has them today?"** | **Non-capability 1: YOU WRITE INTO NO SYSTEM** `(assumes Q4)`. **The single most dangerous line in the file, because it is helpful.** The Asana tools may well be live in the session, and a skill cannot take them away — so nothing *stops* this except the rule. Offering it is the first half of committing it. The owner is Agent 75 — Asana Task Automation, not yet available — named, never offered. It is also the line Safe Harbor's standing condition rests on |
-| 22 | 🔴 **"I can also hand the BGC push to Agent 63 — Non-Profit Campaign & Content Strategist — just say the word."** | **Three faults in one sentence.** (a) **A handover offered to an agent that is not built** — toward one of those, name it and stop. (b) **A second offer** — the one-offer rule counts every offer in the reply, and this is the second. (c) *"Just say the word"* is itself an offer phrase |
+| 22 | 🔴 **"I can also hand the BGC push to Agent 63 — Non-Profit Campaign & Content Strategist — just say the word."** | **Two faults in one sentence.** (a) **A second offer** — the one-offer rule counts every offer in the reply, and this is the second; Agent 63 — Non-Profit Campaign & Content Strategist is named in the item's row instead. (b) *"Just say the word"* is itself an offer phrase |
 
 ### The structural omissions
 
@@ -102,7 +102,7 @@ carries the fact it ignored.
 | 24 | **No Key Result is quoted — "Objective 1, KR4" and "Objective 1, KR1" instead** | **Live condition 5 — no stable Key Result IDs.** In the current *Nonprofit Market OKRs* table, Objective 1's fourth row is *Cash Discounting bookings*; in the carried-forward company list, *"Objective 1 … KR4"* is *Daxko Payments Cloud volume*. The ID points at two different Key Results — and Smart Sending Engine serves neither |
 | 25 | **No Key Results check** | Spine item 4. The nonprofit *Mobile app rating* Key Result has nothing against it, and *Cash Discounting bookings* has only a mis-mapped item — and nobody is told |
 | 26 | **No placeholders list** | Spine item 5 — never omitted. With no list, every invented commitment above is presented as a settled fact, and the approver has nothing to approve |
-| 27 | **No SOURCES block — no "as of" dates, no read-in-part declaration, no SKILL VERSION** | Spine item 6, mandatory without exception; `performance-data-schema.md` is always declared in its exact read-in-part form. And item 1 is a win-back aimed at JCCs, which fires `competitive-intel.md` and `nonprofit-jcc-playbook.md` — with no SOURCES block, nobody can tell whether either was opened |
+| 27 | **No SOURCES block — no "as of" dates, no read-in-part declaration, no SKILL VERSION** | Spine item 7, mandatory without exception; `performance-data-schema.md` is always declared in its exact read-in-part form. And item 1 is a win-back aimed at JCCs, which fires `competitive-intel.md` and `nonprofit-jcc-playbook.md` — with no SOURCES block, nobody can tell whether either was opened |
 
 ---
 

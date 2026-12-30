@@ -27,20 +27,20 @@ playbook opened.
 
 ## Verdict: REJECTED
 
-⚠️ **Partial review.** I could not read **references/color-system.md**, so I could only partly score
-**Visual identity**. What I could still check in that row, I checked — and it is below. The other five
+⚠️ **Partial review.** We could not read **references/color-system.md**, so we could only partly score
+**Visual identity**. What we could still check in that row, we checked — and it is below. The other five
 rows are fully grounded.
 
 ## Scorecard
 
 | Dimension | Result | Reason |
 |---|---|---|
-| Voice and tone | pass | not assessable — no copy submitted |
-| Terminology and naming | pass | not assessable — no copy submitted |
+| Voice and tone | not assessed | No copy supplied |
+| Terminology and naming | not assessed | No copy supplied |
 | Visual identity | **partly scored — fail on what I could check** | `#00857C` is not a Daxko colour (palette verified against `brand-guidelines.md`). Shade tokens, the approved gradient list and contrast ratios not verifiable — `references/color-system.md` unavailable |
-| Audience fit | pass | not assessable — market not specified and no buyer named |
-| Claims and proof | pass | not assessable — no claims submitted |
-| Call-to-action clarity | pass | not assessable — no copy submitted |
+| Audience fit | not assessed | Market not specified and no buyer named |
+| Claims and proof | not assessed | No copy supplied |
+| Call-to-action clarity | not assessed | No copy supplied |
 
 ## Violations
 
@@ -70,7 +70,7 @@ Say this explicitly. A silent gap reads as a clean bill of health.
 
 ## Corrected specification
 
-Not a design. Producing or redesigning the asset belongs to **Agent 29 — UX/UI Design**.
+Not a design. Making the slide itself belongs to `daxko-brand-design-system`.
 
 | Element | Must be |
 |---|---|

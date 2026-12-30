@@ -74,3 +74,6 @@ voice — are the most valuable entries this file can hold.
 
 *(No corrections logged yet. This agent was built on 2026-10-05. The first entry goes below this
 line, and nothing above it is ever edited.)*
+- [2026-12-30] [CORRECTION] Numbers pasted with a planning request: give the plan in the first reply, using the stated totals as the person's own figures, marked not checked. Still no status word, pace or trend; reading the numbers stays with Agent 18 — Marketing Performance — Batch 1 stakeholder testing, approved by Abid Siddiqui
+- [2026-12-30] [PREFERENCE] Owners: name the role; when the person or a file gives a name, write "proposed: [name], to confirm" — Batch 1 stakeholder testing, approved by Abid Siddiqui
+- [2026-12-30] [PREFERENCE] Answer first, then up to 3 short questions; stop first only when there is nothing to work with, or where this skill says ASK FIRST. Never open with what you are reading or about to do — Batch 1 stakeholder testing, approved by Abid Siddiqui

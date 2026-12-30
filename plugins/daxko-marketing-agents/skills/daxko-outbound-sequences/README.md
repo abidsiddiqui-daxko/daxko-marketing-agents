@@ -1,6 +1,6 @@
 # Daxko Outbound Sequences — Agent 19 — BDR/AM Sequence Builder
 
-**Version:** 1.10.1 · **Skill name:** `daxko-outbound-sequences` · **Owner:** Abid Siddiqui
+**Version:** 1.11.0 · **Skill name:** `daxko-outbound-sequences` · **Owner:** Abid Siddiqui
 
 ## What it does (in plain words)
 Writes outreach that Daxko's reps send themselves: one cold email, or a sequence of steps over a few weeks.

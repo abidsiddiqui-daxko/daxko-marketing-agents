@@ -1,25 +1,25 @@
 # ✅ GOOD — a nonprofit period story built on partial, stale and contradictory data
 
 **This is the standard.** Read it before you answer. The template gives you the shape; this gives you
-the bar — how coverage is stated *before* any finding, how a five-month-old figure is dated, how a
+the bar — how the first lines carry the answer *and its biggest limit*, how coverage is stated, how a five-month-old figure is dated, how a
 contradiction is put to the person as one ask-first question instead of being resolved, how a campaign is described without being made the
 cause of anything, and how `cannot say` is used as an answer rather than a dodge.
 
 > 🔴 **THE PASTED BLOCK BELOW IS INVENTED SAMPLE DATA.** It exists so the behaviour has something to
-> act on. Every figure in it is tagged `SAMPLE` where it appears and **none of it may ever be quoted
-> in a real answer.** The figures taken from bundled files — the $25.9M target, the April 2026
+> act on, and **none of it may ever be quoted in a real answer.** The answer below treats the paste as if a person had
+> sent it as real, so its figures read `ACTUAL`. A paste the person labels sample keeps `SAMPLE` on every figure (Law 1). The figures taken from bundled files — the $25.9M target, the April 2026
 > attainment table, the 4.5 app-rating target — are real, and they are the ones carrying real kinds
 > and real dates.
 
 **Why this is a good answer, in one line each:**
 
-- **Coverage is the first thing on the page**, and it names the two brands that were *not* provided.
-  Every later sentence is scoped to the four that were.
+- **The first lines give the answer and what limits it, together**, and name the two brands that were *not*
+  provided. Coverage follows straight after, and every later sentence is scoped to the four that were.
 - **The contradiction is asked, not resolved** — one plain question with a default, in the same
   message as the other questions; the answer then follows the person's pick and still says something
   useful, by stating what both figures agree on.
 - **The April attainment table is used, and dated April**, five months before the period being
-  reported on. The word *"Current"* above it in the source is treated as an authoring artefact.
+  reported on. The word *"Current"* above it in the source is treated as a label, not a date.
 - **The webinar series appears without becoming the cause of anything.**
 - **Every sum is shown.** A reader can re-do all of them.
 - **`cannot say` is chosen, and the reason is given precisely** — including the part that is the
@@ -52,7 +52,10 @@ cause of anything, and how `cannot say` is used as an answer rather than a dodge
 
 ---
 
-## Step 2 in action — the one batched message, before any answer
+## Step 2 in action — the one ask-first message
+
+**Why it asks first here:** the two pipeline lines disagree. Only that, or a sign-off no file records, stops the answer.
+Without it, this reply would go straight to "In short", with the first two points below stated as assumptions.
 
 > Before I read these — three things I have taken from your data, and three quick ones. Reply **"yes"**
 > and I will run with all of it.
@@ -67,16 +70,16 @@ cause of anything, and how `cannot say` is used as an answer rather than a dodge
 >    resize)*
 > 3. **Your two pipeline lines disagree** — nonprofit pipeline generated at 30 Sep 2026 is $12,880,400
 >    on the OKR tracker and $11,402,750 on the Sheets export.
->    1. Show both side by side, with no attainment or status taken from either
+>    1. Show both side by side, with the sums for each and no status from either
 >    2. Use $12,880,400 from the OKR tracker
 >    3. Use $11,402,750 from the Sheets export
 >
->    Reply 1 or 2, or say **go** to use 1.
+>    Reply with the number, or say **go** to use 1.
 >    Your answer makes this stronger, and the answer will change with your choice.
 
 *The person replied:* **"yes, go"**
 
-> ⚠️ **Note what did NOT happen.** Five things could have been asked; three were **inferred and
+> ⚠️ **Note what did NOT happen.** Six things could have been asked; three were **inferred and
 > stated** instead, which costs the person nothing and is auditable. The three that were asked all
 > change the output. And the contradiction was asked in the same breath — plain words, no file names,
 > a default — rather than saved for a second round-trip or resolved by the agent. **One message, then
@@ -86,7 +89,11 @@ cause of anything, and how `cannot say` is used as an answer rather than a dodge
 
 ## The answer
 
-## Coverage — read this before any finding below
+**In short:** Nonprofit pipeline stood at 44.0% or 49.7% of the $25.9M goal at 30 September 2026, depending on which of your
+two figures is right, with one quarter left. Sessions rose 5.67% from Q2 to Q3 2026 on the four sites you sent; SugarWOD and FitnessForce were
+not included, so this is not a portfolio result.
+
+## Coverage — what this rests on
 
 **Given:** GA4 session counts for **four** properties — daxko.com, clubautomation.com,
 zenplanner.com, exercise.com — Q3 2026 against Q2 2026, exported 2026-10-02 · two pipeline totals for
@@ -94,9 +101,8 @@ nonprofit as at 30 Sep 2026 · one mobile app rating.
 
 **NOT given:** GA4 for **SugarWOD** and **FitnessForce** — Daxko has six properties and four were
 provided. **No statement below is about "the portfolio".** Also not given: any Q3 split between New
-Logo and Expansion pipeline, so the largest gap in the April table cannot be re-measured · any
-organic search data, so nothing here speaks to search performance · any spend, so nothing here speaks
-to efficiency.
+Logo and Expansion pipeline, so the largest gap in the April table cannot be re-measured · any MQL or
+demo-request counts, so nothing here speaks to lead volume.
 
 **Inferred rather than asked:** period = Q3 2026 (Jul–Sep), from your date range · market =
 nonprofit · this is Daxko's own marketing, not client work.
@@ -105,12 +111,6 @@ nonprofit · this is Daxko's own marketing, not client work.
 pipeline generated at 30 Sep 2026 is **$12,880,400** (ACTUAL, OKR tracker) and **$11,402,750** (ACTUAL,
 Sheets export) — $12,880,400 − $11,402,750 = **$1,477,650** apart. They cannot both be true, so every
 pipeline statement below is given twice and no status is taken from either.
-
-## Headline
-
-**Sessions rose across the four brands you provided (+5.67%), and nonprofit pipeline attainment is
-44.0% of the $25.9M Key Result on one source and 49.7% on the other, with one quarter of 2026
-remaining — both shown, as you chose, because the two sources disagree.**
 
 ## Key Result status
 
@@ -125,23 +125,19 @@ remaining — both shown, as you chose, because the two sources disagree.**
 **Status: `cannot say`** — and there are two separate reasons, which is worth separating because only
 one of them is about your data.
 
-1. **The disagreement above.** Attainment is either 44.0% or 49.7%, and you chose to see both.
+1. **The disagreement above.** The two figures give two different answers.
 2. 🔴 **No bundled file defines the thresholds.** `references/performance-data-schema.md` lists
    *on-track / at-risk / off-track* as a monthly reporting output and **gives no rule for when a
    number becomes each one.** Assigning one of those three words here would be me inventing the
    threshold and presenting it as a reading. I am not going to do that.
 
-**What the contradiction does NOT destroy, and it is the substantive finding:** both candidate
-figures are **on the same side of the same line.** Three quarters of 2026 have elapsed; attainment is
-44.0% of target on one figure and 49.7% on the other — both reported, neither chosen, no range. The direction is not in dispute; only the
-magnitude is. **The status stays `cannot say` while no threshold rule exists** — when a number counts
-as on track, at risk or off track is not in our files, and no agent invents it. What I can hand over is
-the arithmetic above, with both figures.
+**What holds whichever figure is right:** neither one has reached the target, so there is pipeline still to
+generate on both. The arithmetic for each is in the table above.
 
 **For context, dated:** the last attainment figures in the bundled objectives file are
 **$10,240,700 (ACTUAL, April 2026 — five months before the period you are asking about)**, at 39.5%
 of target. `references/okrs-and-priorities.md` heads that table *"Current attainment"*; **the word
-"Current" there is an authoring artefact and not a date.** It is April data. I am giving it only as a
+"Current" there is a label, not a date.** It is April data. I am giving it only as a
 prior reading, not as a comparison basis, because the April figure and your September figures may not
 be built the same way — and I cannot check that from here.
 
@@ -177,11 +173,8 @@ all marked `[AWAITING SME]`. A model with no window and no credit split cannot a
 **Until those are filled in, nobody at Daxko can honestly say a campaign generated a number** — not
 this agent, and not a spreadsheet.
 
-Two further reasons the causal version would be wrong even with a model:
-`references/nonprofit-learnings.md` records that *"Nonprofit sales cycles are 6-18 months"*, so an
-August touch appearing in a September pipeline figure would be fast for this market; and the same
-file records that YMCA *"budget cycles vary by org — some follow calendar year, some July-June fiscal
-year"*, so August sits in different points of different customers' years.
+**What is not argued here:** that nonprofit sales cycles are too long for an August webinar to show up in September.
+A lead can become open pipeline long before it closes, so the length of the cycle proves nothing either way.
 
 ## Mobile app rating — quoted, and not used
 
@@ -190,12 +183,11 @@ on 80+ App Store ratings for next-gen nonprofit mobile app"* — **4.5 (TARGET)*
 
 Your line reads **4.6**, with **no measurement date and no rating count**. So:
 
-- Its **kind** is `ACTUAL` by context, but **it carries no date**, which makes it **unusable as an
-  actual**. I have not compared it to the target and I have not said the target is met.
+- It has **no date and no period of its own**, so it is `UNSPECIFIED`. I have quoted it once. I have not
+  compared it to the target and I have not said the target is met.
 - The target also has a **second condition** — *80+ App Store ratings* — and no count was provided,
   so even a dated 4.6 would not settle it.
 
-Send the rating with its date and its rating count and this becomes a one-line answer.
 
 ## Cross-market patterns
 
@@ -219,27 +211,29 @@ the nonprofit market strategist.
 
 **SOURCES**
 
-- `references/okrs-and-priorities.md` (as of 2026-08-11) — read in part: *Nonprofit Market OKRs*
+- `references/okrs-and-priorities.md` (as of [from MANIFEST]) — read in part: *Nonprofit Market OKRs*
   (Objective 1 pipeline KR; Objective 2 mobile app rating; the April 2026 attainment table)
-- `references/performance-data-schema.md` (as of 2026-08-11) — read in part: *Core KPI Definitions*
+- `references/performance-data-schema.md` (as of [from MANIFEST]) — read in part: *Core KPI Definitions*
   (Bookings, Deal Velocity), *Market-Specific KPIs → Nonprofit*, *Reporting Cadence*, and
   *Attribution Model* (inside the Carried Forward section — three of its four lines are
   `[AWAITING SME]`)
-- `references/nonprofit-learnings.md` (as of 2026-08-05) — read in full
-- `references/nonprofit-playbook.md` — **not opened.** No finding here needed market context beyond
-  the learnings file
+- `references/nonprofit-learnings.md` (as of [from MANIFEST]) — read in full
 - Data read: GA4 sessions for four of six properties, Q3 2026 vs Q2 2026, exported 2026-10-02 · two
   contradictory nonprofit pipeline totals measured 30 Sep 2026 · one undated mobile app rating
 - Pipeline disagreement: both figures shown side by side — **your choice** (option 1, "go")
 - Gap for the next context-file update: no file defines the on-track / at-risk / off-track thresholds
 - `templates/performance-answer.md` (output shape — PERIOD STORY) ·
   `examples/good-nonprofit-period-story.md` (standard)
-- Corrections: none found — no corrections file present on this machine
+- Corrections: `references/corrections-snapshot.md` — read in full, 0 entries
 - references/MANIFEST.md — every "as of" date above is read from here
-- SKILL VERSION: 1.7.5
+- SKILL VERSION: [read off the line in SKILL.md]
 
-*Want me to hand this to Agent 13 — Content Production to draft campaign copy against the expansion
-gap?*
+**Questions that would sharpen this**
+
+1. How does the 30 September pipeline split between New Logo and Expansion? I have read the total only.
+2. When was the 4.6 app rating taken, and on how many ratings? I have left it out of the comparison.
+
+*Want me to hand this to Agent 2 — OKR Copilot to plan how to close the pipeline gap?*
 
 ---
 

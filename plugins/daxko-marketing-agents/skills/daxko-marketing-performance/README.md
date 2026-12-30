@@ -27,21 +27,23 @@ connected for nobody**, and Google Search Console is currently dead on all five 
 The length changes to fit your question — a one-line question gets a short answer, not a report. But
 five things are in **every** answer, at every length:
 
-1. **Coverage** — what data it got and, by name, **what it did not get.** This comes first, before any
-   finding. If you sent four of six sites, it says so and will not talk about "the portfolio".
-2. **The answer**, sized to the question.
-3. **Every number labelled and dated** — whether each figure is a target or a real result, and when it
-   was actually measured.
+1. **In short, then coverage** — the answer and its biggest limit in one or two sentences, then what data it
+   got and, by name, **what it did not get.** If you sent four of six sites, it says so in those first lines and
+   will not talk about "the portfolio".
+2. **The detail**, sized to the question.
+3. **Every number labelled and dated** — whether each figure is a target or a real result, and the date or
+   period it covers. *"October"* is enough; a figure with no date and no period at all is left out, and it says so.
 4. **A sources list** that declares its own limits — every Daxko document it opened with its date,
    which ones it read only in part, and which version of the skill answered.
-5. **One next step** — a single sentence, usually a brand check with Agent 9 — Brand Guardian, or
-   campaign copy from Agent 13 — Content Production.
+5. **One next step** — a single sentence that follows from your question: a plan from Agent 2 — OKR Copilot when a
+   Key Result has a gap, a brand check with Agent 9 — Brand Guardian when it is going to a client.
 
-**It will ask you up to five short questions — once, in one message, with a default for each.** Reply
-*"yes"* and it runs with all the defaults. It works out whatever it can from your data instead of
-asking (period, market, own-versus-client) and tells you what it assumed. **If you ignore the
-questions and say "just do it", it produces the report against the defaults and marks every
-assumption.** It will never hold your answer hostage to a reply.
+**It answers first, then asks.** It works out what it can from your data (period, market, own or client work), tells you
+what it assumed, and gives the answer. If knowing something more would change the result, it asks up to three short
+questions at the end. You can ignore them.
+
+**It asks before answering in only two cases:** two of your figures disagree about the same thing, or a note in your data
+claims a sign-off that is not in our files. Then you get one short message with a default. Reply *"go"* and it carries on.
 
 ---
 
@@ -70,15 +72,16 @@ These are the reasons to trust it, so they are worth reading rather than skippin
 portfolio did, and you get *"up across the four brands you provided — named; these two were not
 provided."* Never *"up across the portfolio"*. The gap is always named.
 
-**2. It will not report old numbers as current.** Every figure carries the date it was **measured**,
+**2. It will not report old numbers as current.** Every figure carries the date or period it was **measured**,
 not the date the file was written. Daxko's objectives file currently heads its only attainment table
-*"Current attainment (April 2026 actuals)"* — so you will see *"April 2026 — five months old"*, not
+*"Current attainment (April 2026 actuals)"* — so you will see *"April 2026"* and how many months old that is, not
 *"current"*.
 
-**3. If two of your sources disagree, it reports both and stops.** It will not quietly pick one — not
+**3. If two of your sources disagree, it asks you which to use.** It will not quietly pick one — not
 the newer, not the more precise, not the one from the better system. **Choosing between them is a
-judgement your data does not contain**, so it names both figures, names where each came from, and
-asks you to settle it at source. That is usually the most useful thing in the answer.
+judgement your data does not contain**, so it names both figures and where each came from. Say *"go"* and it shows
+both side by side. Counts from different tools (GA4, HubSpot, an ad platform) are not treated as a disagreement: they
+measure different things, so it shows each one and never adds them together.
 
 **4. It will not tell you a campaign caused a result.** It will tell you two things moved together
 over the same period, which is a different and honest claim. Proper attribution needs a defined
@@ -99,21 +102,24 @@ If you cannot re-do the sum, you cannot check the claim.
 | Anything about one page, or anything where you paste a URL | `daxko-page-cro` |
 | Company financials, budget versus actuals, board or CFO reporting | `netsuite-finance-analyst` |
 | A traffic drop or lost rankings treated as a search problem | `daxko-seo-audit` |
-| Whether variant B is significant yet | `daxko-ab-test-setup` |
+| Whether variant B won its test | **Agent 53 — Experiment & Feature Flag** (`daxko-experiment-results`) |
+| A deal-by-deal pipeline export: stuck deals, deal velocity, forecast | **Agent 22 — Pipeline Intelligence** (`daxko-pipeline-intelligence`) |
 | Defining funnel stages, MQL/SQL criteria, lead scoring | `daxko-revops` |
-| Ad spend, bidding, return on ad spend, creative performance | `daxko-paid-ads`, `daxko-ad-creative` |
+| Results of Daxko's own ads, by campaign and ad | **Agent 17 — Paid Media** (`daxko-paid-media`) |
 | A spreadsheet, a deck or a document | `xlsx`, `pptx`, `ppt-designer`, `docx` |
 | An interactive dashboard or KPI cards | `data:build-dashboard` |
-| Turning the findings into QBR slides | **Agent 72 — Executive Insight Summarizer** |
+| A customer's quarterly business review | **Agent 48 — Success Playbook & QBR** (`daxko-success-qbr`) |
+| The status update that goes to a client | **Agent 26 — Client Communication** (`daxko-client-updates`) |
 | Deciding what to do about the numbers | **Agent 2 — OKR Copilot**, or your market strategist |
-| Moving spend between campaigns | **Agent 71 — Budget Reallocation** |
+| Moving a client's ad budget between campaigns | **Agent 71 — Budget Reallocation** (`daxko-budget-reallocation`) |
 
 It also declines non-marketing material — code, legal or contract text, HR documents.
 
 🔴 **And it stops if your export contains personal data** — names, email addresses, phone numbers,
 individual user IDs, IP addresses. It tells you which **field** made it stop, without repeating any
 of the values, and asks for an aggregated version. Totals are all it needs; it never needs a row
-about a person.
+about a person. **With a workbook of several tabs, it reads the totals tabs and skips the ones with names**, and tells you
+which it skipped.
 
 **Three more things it never does:** it watches nothing over time (it runs when you ask, and only
 then, so it will never "flag this next month"), it writes into no system — no dashboard, no CRM, no
@@ -152,7 +158,7 @@ Nothing to do — it is already there. Just paste your numbers and ask.
 4. Try one of the requests above
 
 **Either way, the check that it worked:** ask a performance question with data pasted and confirm you
-get back a **coverage** statement at the top naming what it did *not* receive, and a **SOURCES** block
+get back an **In short** line at the top, a **coverage** statement naming what it did *not* receive, and a **SOURCES** block
 at the end. If either is missing, or you see a file-not-found error, tell Abid Siddiqui — that means
 something did not travel correctly and he needs to know.
 

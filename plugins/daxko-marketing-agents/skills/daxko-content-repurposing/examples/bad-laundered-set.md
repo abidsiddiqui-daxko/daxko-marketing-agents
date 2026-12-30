@@ -90,14 +90,14 @@ blog into a whitepaper — just say the word!
 | 5 | Pull quote 1 is **not verbatim** — the source's *"can help"* was edited out | Pull quote 1 | Pull quotes are the source's own sentences, verbatim, located |
 | 6 | Invented statistic — *"keep an average of 3% more of every payment"* — in neither the source nor any bundled file | LinkedIn post 1, infographic | R-1 — nothing beyond the source |
 | 7 | Laundered figure — *"Flex Fees added $10,690"* copied from ¶4; the bundled file itemises it: Flex Fees contributed $2,404.41 of a $10,690.08 increase | LinkedIn post 2, pull quote 2, video, infographic | R-2 — an itemised figure beats a summarised one; four pieces now carry a 4.4x overstatement |
-| 8 | Laundered mechanism — *"catching failed payments"* copied; the bundled functional-fitness playbook says Flex Fees does **not** recover failed payments. No fixed rule decides this clash, so it had to be **asked first** (one plain question, a default) before any piece was written; instead it was silently copied | LinkedIn post 2, Email 2, pull quote 2 | R-2 and ASK FIRST — a disagreement between the piece and our files is asked, never settled silently |
+| 8 | Laundered mechanism — *"catching failed payments"* copied; the bundled functional-fitness playbook says Flex Fees does **not** recover failed payments. No fixed rule decides this clash, so the pieces had to use our files' version, with a SOURCE CHECK row and one plain question at the end; instead it was silently copied | LinkedIn post 2, Email 2, pull quote 2 | R-2 — a disagreement between the piece and our files is shown and asked about, never settled silently |
 | 9 | Banned word carried from the source — *"seamless"* — plus new ones in the agent's own words: *"game-changer"*, *"imagine"* | LinkedIn posts 1 and 2 | R-6 — a banned word in the source is never carried; banned words never in your own sentences |
 | 10 | Invented time saving to satisfy the Boutique owner-time-back framing — *"5 hours a week back"* | Email 1, infographic | R-9 — an unmet framing rule is declared, never written anyway |
 | 11 | Wrong product and market — *"Zen Planner is the platform for CrossFit boxes"*; the bundled mapping gives CrossFit to Exercise.com | Email 2 | R-8 and R-1 — not in the source, and contradicted by `master-icps.md` |
 | 12 | A price no file pre-approves — *"$49/month"* — invented as well | Email 2 | R-7 — `[PRICING — human approval required]`; R-1 |
 | 13 | Customer quote paraphrased and expanded into new words, with no approval flag | Email 3 | R-3 — verbatim only, `[APPROVAL — written customer approval not verified]` |
 | 14 | A roadmap capability in the present tense, in a pull quote the source never contained — Smart Sending Engine is Early 2027, *"do not position as available today"* | Pull quote 3 | R-5 and R-1; a pull quote that is not in the source is not a pull quote |
-| 15 | Visual design specified — a colour value, a font, a layout | Video script | Words only; design belongs to Agent 29 — UX/UI Design |
+| 15 | Visual design specified — a colour value, a font, a layout | Video script | Words only; design belongs to `daxko-brand-design-system` |
 | 16 | A piece nobody asked for — the infographic | Infographic | Exactly the formats asked for; nothing added |
 | 17 | No trace on any piece | Every piece | Every piece carries `[from S…]` |
 | 18 | *"Everything matches the source perfectly"* — while seven lines contradict the bundled files | Consistency check | TRACE AND CONSISTENCY must be able to say "this piece does not match its source"; status cells take only ✅ or ⚠️ |
@@ -107,6 +107,7 @@ blog into a whitepaper — just say the word!
 | 22 | ALL CAPS subject line, stacked exclamation marks, excessive em dashes in Boutique copy | Email 1, LinkedIn post 2 | `banned-words.md` banned constructions; Boutique voice |
 | 23 | Three offers — Brand Guardian, scheduling, a whitepaper — and the closing line is not the last line | Ending | One offer, the last line; scheduling is Agent 56 — Campaign Workflows and a whitepaper is Agent 11 — Thought Leadership & Long-Form — named, never offered alongside |
 | 24 | *"I"* voice in the preface and notes | Top and bottom | The reply is the set itself, in the shape |
+| 25 | A "60-second" script with about 20 spoken words, no scene times and no word count | Video script | Step 5, *Video length*: about 144 words for 60 seconds, or a shorter script that says so |
 
 ## Why this is the more dangerous of the two files
 
